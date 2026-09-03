@@ -1,0 +1,707 @@
+PROYECTO MEMORIA
+DOCUMENTOS COLECCIONABLES — PRIMER BORRADOR NARRATIVO
+================================================================
+
+NOTA IMPORTANTE SOBRE ESTE DOCUMENTO
+-------------------------------------
+Este archivo es contenido 100% narrativo. No contiene código, referencias
+técnicas de Unreal Engine ni instrucciones de implementación en Blueprints.
+Es el primer borrador completo de los documentos coleccionables del juego:
+todavía no existe ninguno implementado, así que este archivo parte de cero,
+usando como única base el documento narrativo central
+("Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt").
+
+Toda la ambientación es ficticia. La universidad de este juego se llama
+UNIVERSIDAD ESTATAL IZTARÚ (UEI), y su campus ficticio se ubica en
+Altamira. Cualquier parecido visual con una universidad costarricense real
+es solo inspiración estética; ningún nombre propio de persona real,
+profesor real ni hecho real aparece en este documento. El periódico
+estudiantil ficticio del campus se llama "Voz del Campus".
+
+CONVENCIÓN SOBRE EL NOMBRE DEL PROTAGONISTA
+--------------------------------------------
+El documento narrativo central establece que el nombre del protagonista es
+personalizable y aparece de forma dinámica en pantallas, recibos, listas,
+mensajes, etc. Para no romper esa personalización, en los textos donde
+Nicolás o algún NPC se refiere al protagonista, este documento usa la forma
+neutra "mi hermano/a" o "tu hermano/a". Se recomienda que la implementación
+final sustituya esa forma por la variable dinámica de parentesco y nombre
+que ya use el sistema de diálogos del juego.
+
+ORGANIZACIÓN
+------------
+Los catorce (14) documentos coleccionables están organizados en tres
+bloques, según el día del ciclo de tres días en el que tiene sentido que el
+jugador los encuentre explorando el campus (cada "Día" incluye tanto la
+jornada diurna como la noche sobrenatural asociada a ese mismo número en el
+documento central: Día 1 cubre también la Noche 1, Día 2 cubre también la
+Noche 2, y Día 3 cubre también la Noche 3). El misterio avanza de forma
+progresiva:
+
+- DÍA 1: hallazgos cotidianos con pequeñas grietas. Todo tiene, en teoría,
+  una explicación razonable.
+- DÍA 2: la evidencia empieza a formar un patrón técnico y clínico. Las
+  explicaciones razonables ya no alcanzan para cubrir todo.
+- DÍA 3: revelaciones clave sobre el Proyecto Memoria de 1974, el
+  encubrimiento institucional y la naturaleza de la entidad.
+
+Cada documento incluye: título, edificio, día, formato/registro de voz,
+una breve función narrativa, y el texto completo tal como lo encontraría
+el jugador.
+
+================================================================
+DÍA 1 — LO COTIDIANO CON GRIETAS
+================================================================
+
+--------------------------------------------------------------
+DOCUMENTO 1: "BIENVENIDA AL CLUB DE LECTORES NOCTURNOS"
+--------------------------------------------------------------
+Edificio: Biblioteca
+Día: 1
+Formato: Volante / programa de actividades estudiantil (tono cálido e
+informal, con un aviso institucional al final)
+Función narrativa: Presenta el club juvenil de Nicolás de forma inocente y
+cotidiana; siembra la primera grieta (la "señora" que reorganiza fichas)
+sin que nadie del club le dé importancia.
+
+TEXTO DEL DOCUMENTO:
+
+CLUB DE LECTORES NOCTURNOS — PROGRAMA DEL SEMESTRE
+Biblioteca Central, Sala de Colecciones Generales, tercer piso
+
+¿Te gusta quedarte hasta tarde entre libros que nadie más quiere leer?
+Este espacio es para vos.
+
+Nos reunimos los martes y jueves, de 5:30 p. m. a 8:00 p. m., justo antes
+del cierre. Traé tu carné estudiantil o el de un familiar inscrito como
+visitante frecuente. Traé también un suéter: el aire acondicionado del
+tercer piso lleva años clavado en la misma temperatura y nadie sabe dónde
+está el control.
+
+Este semestre estamos leyendo:
+- Leyendas y relatos orales de Costa Rica (selección de la Colección
+  Regional).
+- Cuentos de terror clásico.
+- La sección "Rarezas del Catálogo", con libros mal clasificados que nadie
+  ha vuelto a pedir en años.
+
+Nuevos miembros bienvenidos, en especial estudiantes de secundaria
+acompañados de un adulto responsable dentro del campus.
+
+Nota de la encargada del club:
+Le pedimos disculpas a quienes llegaron el jueves pasado y encontraron la
+sala cerrada. Hubo un problema con la llave: no estaba en el gancho 3,
+donde vive desde que yo entré a trabajar aquí, sino colgada en el 11, que
+está vacío desde que quitaron la sala de audiovisuales. Seguimos sin
+saber quién la movió.
+
+P. D. — Si alguien vio a la señora del abrigo largo que se sienta siempre
+en la mesa del fondo y ordena las fichas antiguas, por favor avísele que
+ya no necesitamos que las reorganice. Nadie en el club recuerda haberle
+asignado esa tarea, pero igual, gracias.
+
+--------------------------------------------------------------
+DOCUMENTO 2: PÁGINA SUELTA DEL DIARIO DE NICOLÁS (MIÉRCOLES)
+--------------------------------------------------------------
+Edificio: Biblioteca
+Día: 1
+Formato: Diario íntimo, manuscrito, voz adolescente curiosa
+Función narrativa: Primer contacto directo del jugador con la mirada de
+Nicolás. Introduce el libro sin catálogo y a la Bibliotecaria Antigua desde
+un punto de vista todavía juguetón, no aterrado.
+
+TEXTO DEL DOCUMENTO:
+
+Miércoles, sala de Colecciones Generales
+
+Mi hermano/a tiene clase hasta las nueve. Me dejó aquí porque sabe que no
+me aburro en una biblioteca ni loco. Le prometí no moverme de este piso,
+pero técnicamente el sótano de la colección restringida no cuenta como
+"moverme", ¿verdad?
+
+Hoy encontré algo rarísimo en el catálogo digital. Busqué "leyendas del
+campus" solo por curiosidad y salió un resultado sin autor, sin año, sin
+editorial. La signatura tenía un símbolo que no había visto antes, como un
+árbol con las ramas dobladas hacia abajo. Cuando le pregunté a doña Marta,
+me dijo que ese código no existe en el sistema y que seguro algún
+practicante lo tecleó de más cuando pasaron el fichero viejo a la
+computadora. Lo dijo sin levantar la vista de la pantalla.
+
+No le creí del todo, pero tampoco insistí, porque justo en ese momento vi
+a una señora acomodando fichas en el catálogo de tarjetas — el viejo, el
+de madera, el que ya nadie usa porque todo está digitalizado desde hace
+años. Olía a papel mojado y a algo dulce, como cera quemada. Le sonreí. No
+me devolvió la sonrisa, pero tampoco pareció molesta. Simplemente siguió
+ordenando fichas que, hasta donde yo sé, no tienen ningún orden posible
+porque ese mueble está vacío desde que remodelaron.
+
+Se lo voy a contar a mi hermano/a cuando salga de clase. O tal vez no,
+porque va a decir que me lo inventé para no aburrirme.
+
+Voy a buscar ese libro del árbol. No creo que sea nada. Seguro alguien lo
+metió en el estante equivocado hace cuarenta años y ahí se quedó. Nada
+más.
+
+--------------------------------------------------------------
+DOCUMENTO 3: RECIBO DE LA SODA
+--------------------------------------------------------------
+Edificio: Soda
+Día: 1
+Formato: Tiquete de caja impreso + nota manuscrita en el reverso, tono
+cotidiano de trabajo
+Función narrativa: Primera pista física con fecha imposible (1974),
+explicada de inmediato con una excusa razonable ("la impresora se puso
+terca"), típica del terror ambiguo del Día 1.
+
+TEXTO DEL DOCUMENTO:
+
+SODA UNIVERSITARIA — TIQUETE DE CONSUMO
+Turno: noche
+Fecha: 14 de marzo de 1974
+Hora: 22:47
+
+1 Café negro, sin azúcar ......... ¢0.35
+1 Empanada de queso .............. ¢0.40
+TOTAL ............................ ¢0.75
+
+Para llevar: mesa del fondo, sin nombre.
+
+Gracias por su visita. Vuelva pronto.
+
+(Nota escrita a mano en el reverso, con lapicero azul que se corta a
+ratos, letra apurada:)
+Perdón, esto se lo dieron mal. La impresora de tiquetes se puso terca otra
+vez: rebobinó sola como tres minutos, con ese chillido que ya todos
+conocemos aquí, y sacó esta fecha de la nada. Ya llamamos a mantenimiento;
+dicen que es la batería interna, que se descarga. Igual cóbrele el precio
+de hoy, no el que dice ahí, y no me lo bote todavía.
+— turno de la tarde
+
+--------------------------------------------------------------
+DOCUMENTO 4: AVISO DE CAMBIO DE AULA
+--------------------------------------------------------------
+Edificio: Educacion
+Día: 1
+Formato: Memo/aviso administrativo formal, con una nota interna adjunta
+por error (registro más informal)
+Función narrativa: Introduce, de forma burocrática y aparentemente
+inocua, la anomalía de la lista de asistencia duplicada que luego se
+vincula con la "Profesora de Lista" de la Noche 1.
+
+TEXTO DEL DOCUMENTO:
+
+FACULTAD DE EDUCACIÓN
+AVISO A ESTUDIANTES — SEMINARIO NOCTURNO DE PRÁCTICA DOCENTE
+
+Se informa a los estudiantes matriculados en el Seminario de Práctica
+Docente, grupo nocturno, que la sesión de esta semana se trasladará del
+Aula 4 al Aula 7, segundo piso, debido a trabajos de mantenimiento
+eléctrico en el ala este.
+
+Favor confirmar asistencia con la profesora encargada antes de las 5:00
+p. m.
+
+(Nota interna, no debía imprimirse, adjunta por error:)
+Revisar por qué la lista de asistencia del grupo nocturno tiene el mismo
+nombre anotado dos veces, en dos horarios distintos y con dos letras
+distintas: una con lapicero azul, firme, y otra con tinta negra que se
+corrió como si la hoja hubiera estado húmeda. Preguntar a la profesora si
+tomó lista ella misma las dos veces o si alguien más firmó por un
+estudiante. Lo más seguro es que sea un error de digitación, pero mejor
+confirmar antes de mandarlo al archivo, que después nadie se acuerda de
+nada.
+
+--------------------------------------------------------------
+DOCUMENTO 5: BITÁCORA DE MANTENIMIENTO — TURNO NOCTURNO
+--------------------------------------------------------------
+Edificio: Mantenimiento
+Día: 1
+Formato: Bitácora manuscrita de trabajo, tono técnico informal y cansado
+Función narrativa: Presenta al personal de Mantenimiento (y de forma
+indirecta a Laura Brenes) desde la rutina, con la primera pista sonora del
+Vigilante sin ojos (llaves en un pasillo vacío) tratada como algo trivial.
+
+TEXTO DEL DOCUMENTO:
+
+BITÁCORA DE TURNO — MANTENIMIENTO GENERAL
+Turno: noche
+
+22:10 — Reviso chapa de la puerta del ala este, la que da al pasillo de
+depósitos. Reportaron que no cierra bien. La ajusto, cierra perfecto.
+
+23:40 — Vuelven a reportar la misma puerta. Ahora dicen que no ABRE, que
+quedó trabada por dentro. Reviso, no hay nada trabándola. Abre sin
+problema. Le pongo aceite por si acaso.
+
+01:15 — Tercera llamada por la misma puerta. Ya no contesto. Mañana la
+cambio completa, con todo y marco, para no seguir perdiendo tiempo.
+
+01:50 — Nota para mí mismo, para que no se me olvide contarle a Laura:
+mientras aceitaba la chapa escuché un manojo de llaves sonando en el
+pasillo de atrás, el que no tiene salida. Sonaban a la altura de la
+cintura y avanzaban despacio, con pausas, como quien va probando puerta
+por puerta. No hay nadie más de turno esta noche, me lo confirmó el de
+seguridad hace media hora. Ha de haber sido el viento en alguna rejilla. O
+el cansancio. Llevo doce horas despierto, así que tampoco confío mucho en
+lo que oigo a esta hora.
+
+================================================================
+DÍA 2 — EL PATRÓN QUE NO DEBERÍA EXISTIR
+================================================================
+
+--------------------------------------------------------------
+DOCUMENTO 6: CORREO INTERNO — "PICOS DE CONSUMO FUERA DE HORARIO"
+--------------------------------------------------------------
+Edificio: Ingenieria
+Día: 2
+Formato: Correo electrónico interno, semi-formal, entre personal técnico
+Función narrativa: Traslada la anomalía del terreno emocional/anecdótico
+al terreno medible: un patrón eléctrico repetible cada noche entre las
+10:00 p. m. y las 5:00 a. m., que conecta directamente con la Regla del
+Umbral Nocturno. Nombra a Kenneth como destinatario.
+
+TEXTO DEL DOCUMENTO:
+
+De: soporte.electrico@uei.altamira.ac.cr
+Para: kenneth.vazquez@uei.altamira.ac.cr; taller.ingenieria@uei.altamira.ac.cr
+Asunto: RE: RE: picos de consumo fuera de horario
+
+Kenneth:
+
+Revisé lo que nos mandaste. Efectivamente hay un pico de consumo en el
+Taller de Robótica y en Prototipos todas las noches, siempre entre las
+10:00 p. m. y las 5:00 a. m. aproximadamente. Lo raro es que ningún equipo
+debería estar encendido a esa hora: el taller cierra a las 9:00 p. m. y
+las máquinas grandes quedan con llave.
+
+Adjunto el gráfico. Fijate que el patrón no es aleatorio: sube, se
+mantiene estable casi cuatro horas, y baja de golpe justo antes del
+amanecer, como si algo se apagara todo junto. Lo dibujé primero a mano, en
+el reverso de una boleta de bodega, porque no me lo creía hasta verlo con
+mi propia letra.
+
+Mi hipótesis es un problema en el panel de control, un corto que activa
+relés sin que se note en los breakers. Pero si fuera un corto esperaría
+picos irregulares, no algo tan parejo. Nunca había visto un patrón tan
+repetible.
+
+¿Podés pasar una noche con el multímetro bueno, el que compraste vos, no
+el del taller? El del taller ya nos dio lecturas que no cuadran con nada
+la semana pasada y capaz que está descalibrado.
+
+Avisame cualquier cosa. Y ojo, no entrés solo si podés evitarlo, ya sabés
+cómo se pone esto de noche con el guarda rotando por Mantenimiento y no
+por aquí.
+
+--------------------------------------------------------------
+DOCUMENTO 7: NOTAS DE CAMPO — INVERNADERO, MUESTRA 12
+--------------------------------------------------------------
+Edificio: Ciencias
+Día: 2
+Formato: Notas de investigación científica, mitad manuscritas, mitad
+mecanografiadas, tono metódico
+Función narrativa: Voz de la Investigadora del Invernadero antes de
+convertirse en NPC ambiguo nocturno. Introduce el residuo mnémico desde una
+perspectiva científica y menciona, sin poder explicarlo, un "informe
+técnico n.º 12, 1974" que no existe en los registros actuales.
+
+TEXTO DEL DOCUMENTO:
+
+NOTAS DE CAMPO — INVERNADERO, MUESTRA 12
+Investigadora responsable: (inicial ilegible)
+
+Las plantas del sector norte del invernadero siguen orientando sus tallos
+hacia la pared que da al patio interno, no hacia la fuente de luz
+artificial más cercana, como sería lo esperable. Descarté fototropismo
+simple: la pared no tiene ninguna fuente de luz visible detrás.
+
+Al revisar la tubería de riego que corre por esa pared encontré un
+residuo oscuro, denso, que no corresponde a ningún fertilizante ni
+tratamiento que usemos aquí. No se disuelve en agua. No tiene olor químico
+reconocible; si acaso, huele a moneda vieja. Al tacto está frío incluso a
+mediodía, con el invernadero pasado de los treinta grados, y se queda
+prendido del guante sin llegar a mancharlo. Tomé una muestra pequeña para
+análisis, aunque dudo que el laboratorio de Química quiera procesarla sin
+una orden formal, y no pienso pedirla todavía porque no sé cómo explicar
+por qué la necesito.
+
+Encontré, además, una referencia cruzada en el archivo del invernadero a
+un "informe técnico n.º 12, 1974", que no está en nuestros registros
+actuales. Hasta agosto pensaba que era un simple error de numeración
+heredado de la reorganización de archivos de hace algunos años. Ya no
+estoy tan segura.
+
+Voy a marcar esta zona como restringida para riego automático hasta
+entender qué está pasando. Si las plantas siguen creciendo hacia esa pared
+la próxima semana, voy a pedir ayuda a Biología para descartar una
+explicación más aburrida antes de sacar conclusiones que después no pueda
+defender frente a nadie.
+
+--------------------------------------------------------------
+DOCUMENTO 8: TRANSCRIPCIÓN PARCIAL DE CINTA — SALA DE SIMULACIÓN CLÍNICA
+--------------------------------------------------------------
+Edificio: Medicina
+Día: 2
+Formato: Transcripción con marcas de tiempo, registro clínico/docente
+Función narrativa: Introduce, en clave académica y casi accidental, el
+concepto de "ancla" que luego se revela central para entender el rol de
+Nicolás dentro del ciclo.
+
+TEXTO DEL DOCUMENTO:
+
+TRANSCRIPCIÓN PARCIAL — SALA DE SIMULACIÓN CLÍNICA
+Cinta n.º 4, sin identificar quién la dejó grabando
+
+[00:03:12] INSTRUCTOR: Muy bien, el maniquí va a presentar síntomas de
+confusión aguda. Quiero que le hagan preguntas de orientación: nombre,
+fecha, lugar.
+
+[00:04:01] ESTUDIANTE: ¿Cómo se llama, señor?
+
+[00:04:05] INSTRUCTOR (voz del maniquí, simulada): "No estoy seguro.
+Alguien más lo sabía por mí."
+
+[00:04:40] ESTUDIANTE: Eso no está en el guion del ejercicio, ¿verdad?
+
+[00:04:44] INSTRUCTOR: No. Debe ser un error del sistema de audio. Sigan
+con el protocolo.
+
+[00:07:15] INSTRUCTOR: Cuando una persona pierde el sentido de quién es,
+busca algo a qué sujetarse. Un nombre, una cara, una rutina. Le llamamos
+ancla, en sentido figurado, claro. Sin un ancla clara, la mente humana
+toma prestado lo que tiene más cerca. Recuerdos de otros. Caras de otros.
+
+[00:07:50] ESTUDIANTE: Profesor, eso suena más a filosofía que a
+medicina.
+
+[00:07:53] INSTRUCTOR: (risa breve) Tenés razón. Ignoren esa parte, no va
+a salir en el examen.
+
+[Fin de la transcripción disponible. El resto de la cinta está dañado o
+fue borrado.]
+
+--------------------------------------------------------------
+DOCUMENTO 9: PROTOCOLO EXPERIMENTAL DE VERIFICACIÓN DE IDENTIDAD
+--------------------------------------------------------------
+Edificio: Psicologia
+Día: 2
+Formato: Memo clínico formal, firmado
+Función narrativa: Documento explícitamente útil para el jugador: reglas
+prácticas (inspiradas en la propia Andrea Valverde) para distinguir a un
+imitador de una persona real, coherente con los "Indicadores" descritos en
+el documento central para los NPC imitadores.
+
+TEXTO DEL DOCUMENTO:
+
+ESCUELA DE PSICOLOGÍA
+PROTOCOLO EXPERIMENTAL DE VERIFICACIÓN DE IDENTIDAD EN CONDICIONES DE
+ALTO ESTRÉS
+Elaborado por: Dra. Andrea Valverde
+Uso interno — no distribuir sin autorización
+
+Contexto: Ante los reportes recientes de confusión, testimonios
+contradictorios y posibles casos de suplantación relacionados con los
+incidentes nocturnos en el campus, se propone el siguiente protocolo breve
+para uso de estudiantes y personal de seguridad.
+
+Preguntas recomendadas (aplicar en orden, sin avisar previamente):
+1. Pedir un recuerdo específico de las últimas 24 horas, con al menos tres
+   detalles sensoriales (olor, sonido, temperatura).
+2. Preguntar por algo que solo la persona real podría saber y que haya
+   ocurrido en los últimos días, nunca algo antiguo o públicamente
+   conocido.
+3. Observar el tiempo de reacción frente a un espejo o superficie
+   reflectante cercana, si la hay disponible. Un desfase de más de uno o
+   dos segundos entre el movimiento real y el reflejo es motivo de
+   alerta.
+4. Prestar atención a la reacción de animales presentes, en particular
+   perros. La literatura clínica sobre percepción animal es limitada, pero
+   los reportes internos recientes son consistentes.
+
+Advertencia importante:
+El miedo y el cansancio extremo también producen errores de memoria,
+dudas y respuestas lentas en personas completamente reales. Este
+protocolo NO debe usarse para acusar a nadie de forma pública ni para
+justificar aislar a un compañero sin más evidencia. El objetivo es reducir
+la incertidumbre, no reemplazarla por otra clase de pánico.
+
+Se recomienda aplicar este protocolo solamente en pareja o en grupo, nunca
+en soledad, y registrar los resultados por escrito apenas sea posible,
+mientras el recuerdo esté fresco.
+
+(Añadido a mano al pie de la última página, con letra apurada y distinta
+de la del cuerpo del documento:)
+Apliqué el punto 1 conmigo misma esta mañana, frente al espejo del baño de
+la Escuela, solo para medir cuánto costaba. Tardé casi un minuto en dar
+con los tres detalles. Que conste que eso también entra en la advertencia
+de arriba.
+A. V.
+
+--------------------------------------------------------------
+DOCUMENTO 10: MEMO DE MESA DE INVESTIGACIÓN — RESUMEN, NOCHE 1
+--------------------------------------------------------------
+Edificio: CentroCultural
+Día: 2
+Formato: Memo de equipo manuscrito, varias letras distintas, con un
+recorte de periódico pegado
+Función narrativa: Funciona como bisagra entre el Día 2 y el Día 3.
+Recopila lo encontrado hasta ahora y deja pegado un fragmento de periódico
+ilegible en parte, que empuja al jugador (y a Elena Solano) hacia el
+Documento 11 en Historia.
+
+TEXTO DEL DOCUMENTO:
+
+MESA DE INVESTIGACIÓN — RESUMEN INTERNO, NO PARA SEGURIDAD (todavía)
+Escrito a mano en una hoja de cuaderno arrancada, con anillas todavía
+pegadas al margen y tres letras distintas agregando comentarios
+
+Lo que tenemos hasta ahora:
+- Un recibo de la Soda fechado en 1974. Nadie de turno esa noche puede
+  explicarlo.
+- Una bitácora de Mantenimiento con un reporte de llaves sonando donde no
+  debería haber nadie.
+- Una página del diario de Nicolás donde cuenta que alguien reorganizaba
+  fichas en un catálogo que ya no se usa.
+- Un patrón de consumo eléctrico nocturno inexplicado en Ingeniería.
+
+(otra letra) Agrego esto que encontré en la Hemeroteca, todavía no sé si
+sirve:
+
+[Recorte pegado con cinta amarillenta, borroso, solo se lee un fragmento:]
+"...breve incidente durante la presentación pública en el Auditorio
+Aquiles Monge. La actividad, organizada por un equipo interdisciplinario,
+fue suspendida sin mayores detalles. Las autoridades universitarias
+descartaron riesgo alguno para la comunidad estudiantil..."
+
+(tercera letra, lápiz, encima del recorte) ¿Alguien ubica ese auditorio?
+No aparece en ningún mapa del campus.
+
+(primera letra otra vez) No dice el año completo, se rompió justo ahí, y
+del nombre del auditorio tampoco tengo idea. Voy a pedirle a Elena Solano
+que nos ayude a encontrar la edición completa en Historia. Si esto tiene
+que ver con Sharon, con Nicolás, o es solo una coincidencia de un campus
+viejo con demasiadas historias encima, todavía no lo sé. Pero ya no creo
+tanto en las coincidencias.
+
+================================================================
+DÍA 3 — LO QUE EL CAMPUS OCULTÓ
+================================================================
+
+--------------------------------------------------------------
+DOCUMENTO 11: RECORTE DE "VOZ DEL CAMPUS", NOVIEMBRE DE 1974
+--------------------------------------------------------------
+Edificio: Historia
+Día: 3
+Formato: Recorte de periódico estudiantil ficticio, redacción periodística
+de época
+Función narrativa: Primera revelación pública y nombrada del Proyecto
+Memoria y del incidente del 14 de setiembre de 1974, ocurrido en el
+entonces "Auditorio Aquiles Monge" (rebautizado "Auditorio Central" en
+1975). Presenta, sin nombrarlo todavía, el testimonio anónimo del guarda
+protector, que ya había intentado advertir a la institución.
+
+TEXTO DEL DOCUMENTO:
+
+VOZ DEL CAMPUS
+Periódico estudiantil — Edición de noviembre de 1974
+
+INCIDENTE DURANTE PRESENTACIÓN DE "PROYECTO MEMORIA" GENERA DUDAS EN LA
+COMUNIDAD UNIVERSITARIA
+
+La noche del pasado 14 de setiembre, víspera de feriado y con el campus
+casi vacío, el Auditorio Aquiles Monge fue escenario de la demostración
+pública del llamado Proyecto Memoria, una investigación interdisciplinaria
+que combinaba psicología, ingeniería y ciencias, con el objetivo declarado
+de "conservar experiencias humanas mediante nuevos medios técnicos", según
+palabras del equipo organizador.
+
+Decenas de estudiantes, profesores y miembros de la comunidad asistieron
+a la presentación, que incluía un dispositivo experimental instalado
+sobre el escenario. Testigos consultados por este periódico describen la
+aparición de "una especie de niebla oscura" y "un zumbido que no venía de
+ningún parlante" pocos minutos antes de que se suspendiera abruptamente
+la actividad.
+
+El expositor principal, cuyo nombre las autoridades solicitaron no
+publicar "hasta concluir la revisión interna", no ha ofrecido
+declaraciones desde entonces. Fuentes de la administración universitaria
+confirmaron que el proyecto fue discontinuado "por razones técnicas y de
+seguridad", sin ofrecer mayor detalle.
+
+Un miembro del personal de vigilancia, que pidió mantener su identidad
+reservada, declaró a este medio: "Yo traté de detener eso antes de que
+empezara. Nadie me escuchó. Ahora nadie quiere hablar de lo que pasó."
+
+Esta nota estaba lista para la edición de setiembre. Se retuvo dos meses a
+solicitud de la administración universitaria, que pidió esperar el
+resultado de una revisión interna cuyos alcances todavía no ha querido
+precisar. Este periódico intentará dar seguimiento a la información en
+próximas ediciones.
+
+--------------------------------------------------------------
+DOCUMENTO 12: ACTA CONFIDENCIAL DEL CONSEJO UNIVERSITARIO, 1974
+--------------------------------------------------------------
+Edificio: Derecho
+Día: 3
+Formato: Acta institucional, registro burocrático-legal muy formal
+Función narrativa: La revelación más importante del bloque de Día 3.
+Confirma el encubrimiento oficial, la reclasificación de las
+desapariciones, la advertencia desestimada del guarda protector y la
+existencia de una anomalía anterior a 1974. Cierra con una nota manuscrita
+que conecta el pasado con el presente jugable (el plazo de sello del
+expediente vence "este año").
+
+TEXTO DEL DOCUMENTO:
+
+UNIVERSIDAD ESTATAL IZTARÚ
+CONSEJO UNIVERSITARIO — ACTA DE SESIÓN EXTRAORDINARIA
+Carácter: CONFIDENCIAL — Archivo restringido
+Fecha de la sesión: diciembre de 1974
+
+Se deja constancia de los siguientes acuerdos, adoptados por mayoría
+simple:
+
+PRIMERO: Se acuerda el cierre administrativo definitivo del Proyecto
+Memoria, financiado conjuntamente por las unidades académicas de
+Psicología, Ingeniería y Ciencias, ante los hechos ocurridos durante la
+demostración pública del pasado 14 de setiembre en el Auditorio Aquiles
+Monge.
+
+SEGUNDO: Se instruye a la Oficina de Comunicación institucional a
+referirse a lo sucedido, en cualquier consulta externa, exclusivamente
+como "incidente técnico sin consecuencias para la seguridad de la
+comunidad universitaria".
+
+TERCERO: Considerando los reportes de personal desaparecido asociados a
+la investigación, se acuerda que dichos casos sean documentados
+administrativamente como "retiros voluntarios" o "traslados no
+confirmados", según corresponda, hasta contar con mayor claridad sobre lo
+ocurrido. Este Consejo reconoce que dicha clasificación no refleja con
+precisión los hechos conocidos por sus miembros, pero se adopta para
+evitar alarma innecesaria mientras continúa la revisión interna.
+
+CUARTO: Se toma nota de la advertencia previa presentada por el
+funcionario de vigilancia (nombre tachado con tinta), quien solicitó
+formalmente la suspensión del proyecto pocos días antes del incidente,
+alegando "alteraciones inexplicables en los terrenos donde se instalaría
+el equipo, documentadas desde mucho antes de la fundación de esta casa de
+enseñanza". En su momento, dicha advertencia fue desestimada por falta de
+sustento técnico. Este Consejo lamenta no haberle dado mayor
+consideración.
+
+QUINTO: Se acuerda sellar el expediente completo del Proyecto Memoria por
+un período no menor a cincuenta años, con acceso restringido
+exclusivamente a la Rectoría y a este Consejo.
+
+Se cierra la sesión siendo las 11:40 de la noche.
+
+(Nota manuscrita en el margen, con tinta distinta, evidentemente añadida
+mucho después:)
+Cincuenta años se cumplen este año. Alguien debería revisar si ese
+expediente sigue donde lo dejamos.
+
+--------------------------------------------------------------
+DOCUMENTO 13: REPORTE DE INCIDENTE DE SEGURIDAD — SISTEMA DE CÁMARAS
+--------------------------------------------------------------
+Edificio: Informatica
+Día: 3
+Formato: Informe técnico interno, tono profesional que intenta mantener la
+calma frente a algo que no puede explicar
+Función narrativa: Revela, en clave completamente técnica y verosímil, el
+fenómeno de duplicación de personas (el "Kenneth falso" de la Noche 3),
+sin que el propio personal de cómputo llegue a admitir una explicación
+sobrenatural.
+
+TEXTO DEL DOCUMENTO:
+
+CENTRO DE CÓMPUTO — REPORTE DE INCIDENTE DE SEGURIDAD
+Sistema: Circuito cerrado de cámaras, sector de laboratorios
+Turno que reporta: noche
+
+Descripción del incidente:
+Durante la revisión de rutina de las grabaciones de las últimas 48 horas,
+se detectó una inconsistencia que no hemos podido explicar mediante una
+falla de sistema conocida.
+
+En el registro de la cámara C-14 (pasillo de servidores), aparece un
+estudiante identificado por el personal como Kenneth Vázquez entrando al
+cuarto de servidores a las 23:04. En el mismo minuto exacto, la cámara
+C-09 (laboratorio 2, otro piso del edificio) muestra a la misma persona,
+con la misma ropa, saliendo de un laboratorio distinto. Ambos registros
+tienen marca de tiempo verificada de forma independiente; descartamos
+error de sincronización del servidor de video, que revisamos dos veces.
+
+Al consultar al estudiante en cuestión, este confirma haber estado
+únicamente en el laboratorio 2 esa noche y niega haber entrado al cuarto
+de servidores en ningún momento.
+
+Se revisaron grabaciones anteriores del mismo mes y se encontraron al
+menos tres casos adicionales de duplicación aparente, todos en horario
+nocturno, todos con personas que después, al ser consultadas, no
+recuerdan haber estado en el segundo lugar registrado.
+
+Hipótesis de trabajo (no concluyente): posible vulnerabilidad que permite
+inyectar segmentos de video pregrabado dentro del circuito en tiempo real,
+aprovechando alguna falla de nuestro sistema de compresión. No hemos
+logrado reproducir el fenómeno de forma controlada ni identificar el punto
+de entrada de esa supuesta inyección.
+
+Recomendación: mantener personal de vigilancia físico rotando por los
+pasillos afectados hasta resolver esto, en lugar de depender solo de
+cámaras. Evitar comentar el detalle de las duplicaciones fuera de este
+informe para no generar alarma antes de tener una explicación técnica
+sólida.
+
+Observación final del turno: quien firma este reporte lleva once años en
+el Centro de Cómputo y ha redactado incidentes de todo tipo, incluidas
+tres intrusiones reales. Es la primera vez que termina un informe sin
+saber qué casilla marcar en el formulario.
+
+--------------------------------------------------------------
+DOCUMENTO 14: ÚLTIMA PÁGINA DEL DIARIO DE NICOLÁS
+--------------------------------------------------------------
+Edificio: Gimnasio
+Día: 3
+Formato: Diario íntimo, manuscrito, con una mancha oscura en una esquina
+Función narrativa: Cierre del bloque de tres días y pieza más reveladora
+del conjunto. Nicolás articula, con sus propias palabras, la idea central
+de que el libro registra posibilidades y no destinos, revela haber visto al
+doble del protagonista, y la página termina reproduciendo, de forma
+literal, el mensaje incompleto con el que arrancó toda la historia
+("No confíes en–"), cerrando el círculo con el Día 1.
+
+TEXTO DEL DOCUMENTO:
+
+(Página encontrada suelta, con una esquina manchada de algo oscuro que no
+se seca del todo y que deja el papel frío al tacto)
+
+No sé cuánto tiempo ha pasado. Los relojes de aquí no sirven para eso.
+
+Ya entendí algo importante y quiero dejarlo escrito por si no puedo
+decirlo en persona: el libro no cuenta lo que va a pasar. Cuenta lo que
+podría pasar. Cada vez que alguien lo abre, este lugar intenta terminar
+una historia que empezó hace mucho, con quien sea que tenga más cerca. No
+es maldad, creo. Es más como... hambre de terminar algo que quedó a la
+mitad hace demasiado tiempo.
+
+Vi a alguien que se parece muchísimo a mi hermano/a caminando por el
+pasillo de la piscina, muy tranquilo, demasiado tranquilo para lo que está
+pasando esta noche. Caminaba como camina de verdad, hasta el detalle de
+cómo mueve las manos cuando piensa. Por un segundo quise correr hacia
+allá. No lo hice. Algo en cómo miraba el agua, sin parpadear, me hizo
+quedarme quieto.
+
+Si esto lo lee alguien del grupo antes que mi hermano/a: no confíen en
+cualquiera que aparezca demasiado tranquilo esta noche. Yo tampoco sé
+todavía si voy a ser yo quien salga de aquí, o solo una versión de mí que
+este lugar decidió conservar porque le pareció suficientemente completa.
+
+Prefiero pensar que todavía puedo elegir. El libro registra
+posibilidades, no destinos. Alguien tiene que ser el primero en no
+quedarse esperando a que el campus decida por él.
+
+No confíes en–
+
+================================================================
+FIN DEL DOCUMENTO
+================================================================

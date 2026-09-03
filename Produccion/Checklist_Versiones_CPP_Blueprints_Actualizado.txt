@@ -934,7 +934,8 @@ BIBLIOTECA:
 [ ] Todos los eventos definitivos de Noche 1.
 
 GENERALES:
-[ ] Árbol del Conocimiento.
+[ ] El Árbol (Nodo 2, "Orden del Árbol" — llamado "Árbol del Conocimiento" en versiones
+    anteriores de este checklist; unificado con el nombre usado en la narrativa).
 [ ] Soda.
 [ ] Recibo de 1974.
 [ ] Profesora de Lista.
@@ -1795,7 +1796,7 @@ Estado por zona:
   intentar de nuevo por script sin que el usuario lo pida).
 - Estudios Generales (Capítulo 2): vestíbulo, soda y escaleras
   (provisional) listos, más la mesa/sillas de la soda. Pendiente:
-  ARC-GEN-001 (fachada con el Árbol del Conocimiento — el usuario
+  ARC-GEN-001 (fachada con el Árbol, Nodo 2 "Orden del Árbol" — el usuario
   decidió dejarlo pendiente por ser otra forma orgánica como los
   árboles, no intentar por script sin confirmar con el usuario
   primero), mostrador de cocina/caja (FUR-GEN-002), bandejas

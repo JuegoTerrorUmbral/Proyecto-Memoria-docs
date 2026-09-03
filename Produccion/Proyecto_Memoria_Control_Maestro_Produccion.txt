@@ -313,7 +313,18 @@ Cuando dos documentos parezcan contradecirse, usar este orden:
    Para escala y medidas.
 
 5. Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt
-   Para narrativa y contenido.
+   Para narrativa y contenido. Este documento es la fuente narrativa central;
+   en caso de contradicción, tiene prioridad sobre los documentos
+   complementarios de la carpeta General:
+   - Narrativa_Lore_Campus_IA.txt (fuente canónica de nombres/fechas de
+     trasfondo, historia fundacional y figuras del pasado).
+   - Narrativa_Dialogos_Personajes_IA.txt (guion completo de diálogos,
+     Día 1 a Día 4 / Noche 1 a Noche 4, los 7 finales).
+   - Narrativa_Notas_Coleccionables_IA.txt (14 documentos coleccionables
+     jugables).
+   - Narrativa_Trailer_StorePage_IA.txt (guion de tráiler y copy de tienda).
+   Procedencia y revisiones de estos cuatro documentos, registradas en
+   Registros/Trazabilidad_Narrativa_IA.txt.
 
 6. Otras recomendaciones.txt
    Para orientación general.
@@ -704,6 +715,9 @@ Ending.Release.Available
 Ending.Containment.Available
 Ending.Exchange.Available
 Ending.FalseRescue.Available
+Ending.SplitGroup.Available
+Ending.Loop.Available
+Ending.Secret.Available
 
 DECISIONES PENDIENTES
 ---------------------

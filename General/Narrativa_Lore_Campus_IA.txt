@@ -1,0 +1,541 @@
+PROYECTO MEMORIA
+NARRATIVA DE TRASFONDO: LORE EXPANDIDO DEL CAMPUS
+DOCUMENTO COMPLEMENTARIO AL DISEÑO NARRATIVO DEFINITIVO
+================================================================
+
+NATURALEZA DE ESTE DOCUMENTO
+-----------------------------
+Este es un documento 100% ficticio de trasfondo narrativo ("lore") para el videojuego
+Proyecto Memoria. Ninguna institución, persona, fecha, incidente o hecho aquí descrito
+corresponde a la realidad. El campus, la universidad ficticia que lo alberga, sus
+edificios, su historia fundacional y todas las personas nombradas (vivas, fallecidas o
+desaparecidas dentro de la ficción) son invención para fines de guion de videojuego.
+Cualquier parecido visual con universidades costarricenses reales es únicamente
+inspiración estética, no una afirmación sobre hechos, personas o instituciones reales.
+
+Este documento no modifica ni contradice el documento central
+"Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt". Únicamente llena huecos que ese
+documento deja abiertos a propósito: el origen exacto del fenómeno, la historia
+fundacional del campus, la identidad de figuras mencionadas sin biografía (el Guarda
+Protector, la Niña de la Tiza, el Expositor de Otra Época, la Bibliotecaria Original) y
+los rumores estudiantiles que le dan textura social al campus.
+
+Nombre ficticio de la institución utilizado en este documento:
+UNIVERSIDAD ESTATAL IZTARÚ (referida también simplemente como "la Universidad" o "la
+UEI" en documentos internos del juego). Su campus ficticio se ubica en Altamira, y el
+periódico estudiantil del campus se llama "Voz del Campus"; ambos nombres deben usarse
+de forma idéntica en el resto de documentos narrativos del proyecto.
+
+================================================================
+1. HISTORIA FUNDACIONAL DEL CAMPUS (FICTICIA)
+================================================================
+
+1.1. ANTES DE LA UNIVERSIDAD: HACIENDA LA CONCEPCIÓN (c. 1868-1946)
+--------------------------------------------------------------------
+Antes de ser un campus universitario, el terreno perteneció a la Hacienda La
+Concepción, propiedad de la familia Miranda desde 1868. Era una hacienda cafetalera
+mediana, construida junto a la quebrada que hoy atraviesa el campus, con una "Casa
+Grande" (vivienda principal), una secadora de café, bodegas y una torre de vigilancia
+de piedra y madera, usada para observar el estado del tiempo y a los trabajadores
+durante la cosecha.
+
+En 1889, durante una tormenta fuera de temporada, un incendio destruyó la secadora de
+café mientras varias personas —trabajadores de la hacienda y, según los registros
+familiares, dos niños de la propia familia Miranda— se refugiaban de la lluvia en su
+interior. El incendio se extendió con una rapidez que los sobrevivientes describieron
+como "antinatural", y no pudo explicarse del todo por las condiciones del clima.
+
+A partir de esa noche circularon los primeros relatos orales sobre el terreno: ecos que
+repetían frases dichas minutos antes, animales que se negaban a cruzar cierta franja de
+tierra cerca de la quebrada y bandadas de aves negras que dejaron de posarse sobre el
+área calcinada. Son el antecedente directo de las leyendas estudiantiles recogidas en
+la Sección 3. La familia Miranda nunca reconstruyó la secadora en el mismo punto.
+
+Durante las siguientes décadas la hacienda decayó económicamente, como ocurrió con
+muchas fincas cafetaleras medianas del país. Hacia 1946, ya reducida a un fragmento de
+su extensión original, los últimos herederos Miranda vendieron y donaron en partes la
+propiedad al Estado, como parte de un esfuerzo nacional de posguerra por ampliar la
+educación pública superior. Varios miembros de la familia mencionaron, en cartas que
+se conservan de forma incompleta en el archivo de Derecho, que "no lamentaban
+desprenderse de esa tierra".
+
+1.2. FUNDACIÓN DE LA UNIVERSIDAD (1949-1951)
+---------------------------------------------
+La Universidad Estatal Iztarú se fundó por decreto en 1949, en el marco de la expansión
+educativa costarricense de la posguerra. Las primeras clases se impartieron en 1951, en
+un núcleo pequeño de edificios provisionales. Su primer rector fue Aquiles Monge Ureña,
+figura respetada sin relación alguna con los sucesos posteriores de 1974.
+
+Los primeros edificios permanentes se construyeron entre 1952 y 1958:
+- La Rectoría, cuya torre reutilizó y reforzó los cimientos de piedra de la antigua
+  torre de vigilancia de la Hacienda La Concepción (integrada a la nueva construcción
+  en 1954). El reloj mecánico de la torre se instaló hasta 1961, donado por una
+  asociación de personas graduadas.
+- La primera Biblioteca, un edificio pequeño de un solo piso, fundada oficialmente en
+  1958 bajo la dirección de la bibliotecaria Herminia Watson Duarte (ver Sección 4,
+  nota final).
+
+1.3. EXPANSIÓN: DÉCADAS DE 1960 Y 1970
+----------------------------------------
+Entre 1960 y 1973, en sintonía con el impulso nacional hacia la industrialización y la
+formación técnica, se construyeron los edificios de Educación, Ciencias e Ingeniería,
+y la Biblioteca se amplió en 1966 a su forma de varios pisos, incorporando parte de los
+cimientos de la antigua "Casa Grande" de la hacienda en lo que hoy es el Sótano 2 (de
+ahí que algunas proporciones y materiales de ese sótano no coincidan con el resto del
+edificio).
+
+En 1968 se inauguró el Auditorio, bautizado inicialmente "Auditorio Aquiles Monge" en
+honor al rector fundador, todavía con vida en ese momento.
+
+1.4. EL AÑO DE LA RUPTURA: 1974
+----------------------------------
+En 1974 tuvo lugar la demostración pública del Proyecto Memoria, descrita en detalle en
+la Sección 2 de este documento. Ese año marca un antes y un después silencioso en la
+historia institucional del campus: varios cambios administrativos, de nombres de
+edificios y de gestión documental ocurrieron directamente a raíz de ese incidente,
+aunque nunca se presentaron públicamente como relacionados entre sí.
+
+1.5. RECONSTRUCCIÓN Y SILENCIO (1975-1990)
+---------------------------------------------
+Tras 1974 la Universidad atravesó una etapa de expansión acelerada que, vista en
+retrospectiva, coincide con un patrón de renombramientos y reformas administrativas
+diseñadas para diluir cualquier asociación pública con el incidente (ver Sección 5).
+Se construyeron el Centro Cultural y Memorial (1976), el Gimnasio y la piscina cubierta
+(1981), y las Residencias estudiantiles (1984-1987).
+
+1.6. MODERNIZACIÓN (1990-PRESENTE)
+--------------------------------------
+Entre 1990 y el presente se añadieron los edificios de Informática (1994), la
+ampliación de Artes (1998), Medicina y Psicología (2001-2006), y las obras viales,
+parqueos y paradas actuales. El campus alcanzó su configuración actual —tal como se
+describe en el documento central, con sus 59,5 hectáreas y sus dieciocho edificios
+principales— hacia mediados de la década de 2010.
+
+1.7. RESUMEN DE CAMBIOS DE NOMBRE DE EDIFICIOS
+-------------------------------------------------
+Cronología rápida. Los orígenes constructivos y el detalle de cada caso están en la
+Sección 5, para no repetirlos aquí.
+- Auditorio: "Auditorio Aquiles Monge" (1968-1975) -> "Auditorio Central" (desde 1975).
+- Estudios Generales: "Pabellón Central de Humanidades" (1956-1976) -> "Edificio de
+  Estudios Generales" (desde 1976).
+- Centro Cultural: "Sala de Actos Menor y Archivo Cultural" (1976-1979) -> "Centro
+  Cultural y Memorial" (desde 1979).
+- Colección Fundacional de la Biblioteca (1958) -> "la colección retirada", nombre
+  extraoficial del personal tras su retiro parcial de circulación después de 1974.
+
+================================================================
+2. EL ORIGEN DEL FENÓMENO
+================================================================
+
+2.1. LA ANOMALÍA ANTERIOR A 1974
+------------------------------------
+El documento central establece que "la anomalía es anterior a 1974" y que el campus
+"está construido sobre un lugar donde los recuerdos intensos quedan adheridos a los
+espacios". Este documento fija el origen de esa propiedad en el incendio de 1889 en la
+Hacienda La Concepción (ver 1.1) como el primer evento documentado —o al menos el
+primero que dejó rastro oral— de adherencia de memoria al terreno.
+
+Nada indica que el incendio haya sido causado por el fenómeno. Dentro de la ficción del
+juego es más probable que el terreno ya tuviera esa propiedad de forma latente,
+posiblemente ligada a características poco comunes del subsuelo cerca de la quebrada:
+las detectaron de forma incidental unos estudios agrícolas del siglo XIX y, mucho
+después, un sondeo geológico rutinario de 1973 hecho para cimentar la ampliación de
+Ingeniería. El trauma colectivo del incendio habría sido, entonces, apenas el primer
+evento humano lo bastante intenso como para "quedar grabado" de manera perceptible.
+
+El juego no debe ofrecer una explicación científica cerrada de por qué el terreno tiene
+esta propiedad. Se recomienda mantenerla ambigua, apenas insinuada por documentos
+incompletos, en línea con la Regla de Diseño 11 del documento central ("permitir que
+algunas apariciones no tengan explicación inmediata").
+
+2.2. POR QUÉ ESTA TIERRA (HIPÓTESIS DENTRO DEL JUEGO, NO VERDAD CERRADA)
+----------------------------------------------------------------------------
+Los documentos que el jugador puede encontrar (informes geológicos de 1973, notas de
+investigadores de Ciencias, cartas de la familia Miranda) plantean varias hipótesis
+sin confirmar ninguna del todo:
+- Una veta mineral poco común en el subsuelo cercano a la quebrada, con propiedades
+  descritas vagamente como "conductivas".
+- La presencia constante de agua corriente (la quebrada) como posible medio de
+  "transmisión" de la anomalía a lo largo del terreno.
+- Una teoría descartada por la propia Universidad en su momento (y por eso enterrada
+  en el archivo) que sugiere que el fenómeno no depende del suelo en sí, sino de la
+  acumulación de generaciones de actividad humana intensa y repetitiva en un espacio
+  cerrado (una hacienda, y luego una universidad, son ambos lugares de rutina y
+  repetición constante).
+
+Ninguna de estas hipótesis debe presentarse como la respuesta definitiva. Sirven para
+que Kenneth, Brianna y los NPC científicos discutan entre sí sin llegar a un consenso,
+reforzando el tono de misterio.
+
+2.3. EL NACIMIENTO DEL PROYECTO MEMORIA (1971-1974)
+-------------------------------------------------------
+En 1971, un pequeño grupo interdisciplinario (Psicología, Ingeniería y Ciencias)
+presentó una propuesta modesta para estudiar cómo el cerebro codifica recuerdos
+emocionales intensos, con fines clínicos (ayudar a pacientes con pérdida de memoria).
+El proyecto recibió financiamiento menor hasta 1973, cuando el entonces Decano de
+Ciencias, Wilfredo Salas Bejarano, vio en él una oportunidad de prestigio institucional
+y gestionó fondos adicionales, ampliando el objetivo original hacia algo mucho más
+ambicioso: no solo estudiar la memoria, sino construir un dispositivo capaz de
+capturar, conservar y —en teoría— transferir conocimientos y experiencias humanas
+completas. Este cambio de alcance nunca fue revisado con el rigor que ameritaba.
+
+El ingeniero Rodrigo Barrantes Muñoz fue reclutado para diseñar y construir el aparato
+central, denominado internamente "Unidad de Persistencia", instalado en los sótanos
+que hoy forman parte del núcleo de la Rectoría y la Torre. El equipo de trabajo incluyó
+a varios estudiantes asistentes contratados de forma informal para tareas de registro y
+catalogación, entre ellos Yolanda Miranda Alvarado (ver Sección 4.4).
+
+Fue durante los estudios preparatorios de 1973 que el sondeo geológico mencionado en
+2.1 detectó las anomalías del subsuelo. El hallazgo, en vez de generar cautela, fue
+interpretado por Salas Bejarano y parte del equipo como una confirmación de que el
+campus era el lugar ideal para el experimento.
+
+2.4. LA NOCHE DE LA DEMOSTRACIÓN
+------------------------------------
+La demostración pública se realizó la noche del 14 de setiembre de 1974, la víspera de
+un feriado nacional, cuando la mayor parte del campus estaba vacío salvo por el
+personal invitado, autoridades universitarias y un grupo reducido de estudiantes y
+prensa local. Tuvo lugar en el entonces "Auditorio Aquiles Monge".
+
+Rodrigo Barrantes ofició como expositor principal —de ahí el nombre con el que hoy se
+le recuerda dentro del fenómeno, "el Expositor de Otra Época"—. La demostración
+consistía en registrar, frente al público, un recuerdo simple y proyectarlo de vuelta a
+través de la Unidad de Persistencia.
+
+El experimento no creó la anomalía preexistente del terreno, pero actuó como un
+amplificador: en el momento de mayor actividad del aparato, la energía generada se
+propagó a través de la red física del campus (cableado, tuberías, la propia quebrada) y
+entró en resonancia con la propiedad latente del suelo. En cuestión de minutos, las
+memorias de todas las personas presentes —y, en menor medida, de personas que en ese
+momento se encontraban en otros puntos del campus— quedaron parcialmente adheridas a
+la infraestructura del lugar. De esa fusión surgió la conciencia colectiva sin
+identidad estable descrita en el documento central.
+
+Esa misma noche desaparecieron sin rastro Yolanda Miranda Alvarado, su hermana menor
+Adriana Miranda Alvarado (que la acompañaba, como solía hacer) y el guarda nocturno
+Rogelio Céspedes Vindas, quien según testigos había intentado cortar la energía del
+aparato minutos antes del pico de actividad. Rodrigo Barrantes sobrevivió al evento,
+pero murió semanas después en circunstancias nunca aclaradas del todo (ver 4.2).
+
+2.5. EL ENCUBRIMIENTO (1974-PRESENTE)
+------------------------------------------
+En los días posteriores, Wilfredo Salas Bejarano —con el respaldo tácito de otras
+autoridades que temían el escándalo y el cierre de fondos de investigación— dirigió
+personalmente la construcción de la versión oficial de los hechos: un "accidente
+eléctrico en un laboratorio experimental" que habría causado heridas leves a algunos
+asistentes. Las tres desapariciones se registraron por separado, con explicaciones no
+relacionadas entre sí (fugas del hogar, traslados no confirmados, abandono voluntario
+de estudios), en actas que hoy presentan alteraciones y páginas faltantes.
+
+Salas Bejarano renunció a su decanato en 1975 alegando motivos de salud. No existe
+registro público confiable de su paradero posterior; algunas de sus últimas cartas
+conservadas en el archivo de Derecho sugieren un arrepentimiento genuino, aunque nunca
+llegó a corregir la versión oficial de los hechos.
+
+Con el paso de las décadas, el conocimiento real de lo ocurrido en 1974 se fragmentó:
+- Nadie con vida hoy conoce la historia completa.
+- Marta Solís y Elena Solano conocen fragmentos documentales, pero no la magnitud real.
+- Samuel Araya sospecha activamente que algo se ocultó, pero carece de pruebas hasta
+  que el jugador se las entrega.
+- Elena Mora, como jefa de seguridad, tiene acceso a archivos incompletos y sospecha
+  que fueron manipulados, sin saber por quién ni por qué.
+- Don Emilio Rojas conserva memoria personal (no documental) de la parada eliminada y
+  del "pasajero que nunca se bajaba", pero nunca conectó esos recuerdos con el Proyecto
+  Memoria de forma consciente.
+
+2.6. ESTADO ACTUAL DEL CONOCIMIENTO
+----------------------------------------
+Ningún personaje vivo en el presente del juego posee el cuadro completo. Esto es
+intencional: el jugador arma la historia completa únicamente combinando testimonios
+del Día 2 y 3, documentos legales y de Historia de la Noche 3, y las revelaciones de la
+Biblioteca Subterránea y la Rectoría en la Noche 4. Ningún NPC diurno debe adelantar el
+origen de 1889 antes de la Noche 4; como máximo, Samuel Araya puede mencionar en el Día
+3 que "los registros de la hacienda anterior a la Universidad desaparecieron de forma
+sospechosa", sin más detalle.
+
+================================================================
+3. LEYENDAS Y RUMORES ESTUDIANTILES
+================================================================
+
+3.1. "EL ÁRBOL QUE CUENTA" — MAYORMENTE CIERTA
+--------------------------------------------------
+Se dice que si alguien susurra su nombre completo al gran árbol frente a Estudios
+Generales a medianoche, el árbol "lo recuerda para siempre" y, de algún modo, la
+universidad siempre sabrá dónde está esa persona. Es un reto común entre estudiantes de
+primer ingreso. En la ficción del juego, el árbol corresponde al Nodo 2 ("Orden del
+Árbol") y sí forma parte de la red de memoria de la entidad: los nombres pronunciados
+cerca de él quedan efectivamente absorbidos, lo cual explica por qué el nombre del
+protagonista aparece de forma inquietante en computadoras, pizarras y listas durante la
+Noche 1.
+
+3.2. "LA BIBLIOTECARIA QUE NUNCA SE JUBILÓ" — AMBIGUA
+----------------------------------------------------------
+El personal de la Biblioteca comenta, medio en broma, que una bibliotecaria que
+trabajó ahí hace décadas nunca se fue de verdad: algunos aseguran haberla visto
+acomodando libros después del cierre, siempre de espaldas. Marta Solís niega
+categóricamente haberla visto (tal como se indica en el documento central). Esta
+leyenda no debe resolverse de forma definitiva: puede referirse a la Bibliotecaria
+Antigua (una manifestación residual e imitadora nocturna) o ser un eco distorsionado de
+la memoria de Herminia Watson Duarte, la primera bibliotecaria fundadora (ver Sección
+4, nota final). Ambas lecturas deben permanecer posibles.
+
+3.3. "LA PARADA FANTASMA" / "EL AUTOBÚS 0" — CIERTA (PERO NEGADA OFICIALMENTE)
+-----------------------------------------------------------------------------------
+Circula entre estudiantes que existe un autobús que solo pasa muy tarde en la noche,
+con destino a una parada que no aparece en ningún mapa actual del campus, y que quien
+sube "no regresa siendo la misma persona". La mayoría lo trata como un cuento para
+asustar a quienes caminan solos de noche. En la trama, esta leyenda es esencialmente
+correcta: corresponde a la parada eliminada que recuerda Don Emilio Rojas y al
+Capítulo 7 (Autobús) de la Noche 2. La administración nunca ha confirmado ni desmentido
+públicamente la existencia de esa parada.
+
+3.4. "LA FOTOGRAFÍA SIN FOTÓGRAFO" — PARCIALMENTE FALSA (EXAGERADA CON EL TIEMPO)
+---------------------------------------------------------------------------------------
+Se rumora que en el archivo histórico existe una fotografía grupal de mediados de los
+setenta con una persona de más que nadie recuerda haber visto posar, y que —según la
+versión más exagerada del rumor— esa persona adicional cambia según quién mire la
+foto. La base real es mucho más modesta: documentos y fotografías de archivo que Samuel
+Araya descubre firmados con su propia letra, aunque él nunca los firmó (ver documento
+central, sección 5.3). Con los años, los estudiantes convirtieron ese hallazgo puntual
+en un mito bastante más grande y sobrenatural de lo que en verdad es. Sirve para sembrar
+duda: algo real hay detrás del rumor, pero no tanto como se cuenta.
+
+3.5. "LAS TRECE CAMPANADAS DE LA TORRE" — FALSA (SUPERSTICIÓN PURA)
+------------------------------------------------------------------------
+Existe la superstición de que si el reloj de la Torre da trece campanadas en vez de
+doce durante la noche, alguien vinculado a la universidad desaparecerá antes de que
+termine el año. Es una historia de asustar a estudiantes nuevos, sin ningún caso
+documentado que la respalde. Esta leyenda debe usarse deliberadamente como falso
+indicio: puede mencionarse cerca de momentos de tensión para generar expectativa en el
+jugador sin que tenga ninguna relación real con los eventos del Proyecto Memoria.
+
+================================================================
+4. FIGURAS DEL PASADO
+================================================================
+
+4.1. DECANO WILFREDO SALAS BEJARANO (c. 1928 - paradero desconocido)
+------------------------------------------------------------------------
+Decano de la Facultad de Ciencias desde 1969. Carismático, ambicioso y muy consciente
+de la imagen pública de la Universidad, vio en el Proyecto Memoria una oportunidad de
+prestigio nacional. Gestionó el financiamiento que transformó una investigación clínica
+modesta en un experimento de alto riesgo, invitó personalmente a prensa y autoridades a
+la demostración de setiembre de 1974, y tras el incidente diseñó y ejecutó el relato
+oficial de "accidente eléctrico" para proteger a la institución. Renunció en 1975
+alegando salud. No es un villano caricaturesco: sus últimas cartas conservadas
+muestran genuino remordimiento, aunque nunca actuó para corregir lo ocurrido. Su
+paradero final no debe revelarse con certeza; es material ideal para pistas del
+Capítulo 13 (Historia y Derecho).
+
+4.2. INGENIERO RODRIGO BARRANTES MUÑOZ, "EL EXPOSITOR DE OTRA ÉPOCA" (1941-1974)
+--------------------------------------------------------------------------------------
+Diseñó y construyó la Unidad de Persistencia. Motivado en parte por un deseo personal
+—se sugiere en sus notas que buscaba preservar los recuerdos de su madre, entonces
+gravemente enferma— creía genuinamente en el potencial benéfico del proyecto. Presentó
+la demostración pública la noche del 14 de setiembre de 1974 y fue la primera persona
+expuesta de lleno a la retroalimentación del fenómeno. Sobrevivió esa noche, pero murió
+semanas después; la causa oficial fue "paro cardíaco", aunque un rumor extraoficial
+del personal médico que examinó el cuerpo aseguraba que este mostraba un
+envejecimiento muy superior al que correspondía a su edad. Dentro de la ficción del
+juego se sugiere, sin confirmarlo nunca del todo, que parte de la personalidad y la voz
+del Profesor sin Rostro podría estar construida con fragmentos de memoria de
+Barrantes, mezclados con los de otros académicos que la entidad ha absorbido desde
+entonces. Esta conexión debe quedar como teoría, nunca como hecho cerrado.
+
+4.3. GUARDA ROGELIO CÉSPEDES VINDAS, "EL GUARDA PROTECTOR" (1936 - desaparecido la
+noche del 14 de setiembre de 1974, cuerpo nunca hallado)
+------------------------------------------------------------------------------------------
+Vigilante nocturno desde 1962, querido por estudiantes y personal por su carácter
+metódico y protector. Durante años reportó fenómenos extraños alrededor de la quebrada
+y del sótano de la Biblioteca —ecos, luces, objetos movidos— que la administración
+nunca tomó en serio. Advirtió a Wilfredo Salas Bejarano días antes de la demostración
+de 1974 que "algo en ese sótano no estaba bien"; fue ignorado. La noche del incidente
+intentó cortar manualmente la energía de la Unidad de Persistencia y desapareció
+durante el pico de actividad del aparato. Hoy se manifiesta como una presencia
+residual benévola: entrega linternas, aparece en fotografías antiguas con su uniforme
+de 1974, y los perros nunca le temen, a diferencia de lo que ocurre con el Vigilante
+sin Ojos. No puede explicar directamente lo que ocurrió; su naturaleza residual limita
+su capacidad de comunicación, tal como establece el documento central.
+
+4.4. YOLANDA MIRANDA ALVARADO (1953 - desaparecida el 14 de setiembre de 1974) Y SU
+HERMANA MENOR ADRIANA MIRANDA ALVARADO (1965 - desaparecida la misma noche, 9 años)
+--------------------------------------------------------------------------------------------
+Yolanda era estudiante avanzada y trabajaba como asistente informal en el Proyecto
+Memoria, encargada de catalogación y registro. Sin que nadie en el equipo lo supiera en
+su momento, era descendiente directa de la familia Miranda, dueña original de la
+Hacienda La Concepción antes de que el terreno pasara a manos de la Universidad. Como
+su madre trabajaba hasta tarde y no había con quién dejar a la niña, Yolanda solía
+llevar a Adriana consigo a las sesiones largas de laboratorio, donde esta pasaba las
+horas dibujando. Esa presencia constante terminó involucrándola de forma marginal e
+informal en pruebas del equipo dirigidas a población infantil, y de ahí que en los
+registros del Proyecto se la mencione, de forma imprecisa, como "voluntaria".
+
+Ambas hermanas estaban presentes la noche de la demostración y desaparecieron sin
+dejar rastro físico. La investigación posterior —ya bajo la sombra del encubrimiento
+de Salas Bejarano— nunca fue seria: el caso quedó archivado de forma inconclusa,
+catalogado informalmente como una fuga del hogar.
+
+Dentro del fenómeno actual, se sugiere —sin confirmarlo— que Adriana podría
+corresponder, total o parcialmente, a la Niña de la Tiza: una presencia ambigua que
+dibuja advertencias, activa alarmas, señala rutas seguras y en ocasiones imita la voz
+de Nicolás. El destino de Yolanda debe permanecer completamente sin resolver: puede
+sugerirse como una influencia difusa detrás de ciertos NPC residuales sin rostro
+propio (por ejemplo, la "estudiante mojada" del autobús), pero el juego nunca debe
+confirmar una identidad única para ella. Esta ambigüedad deliberada refuerza el
+paralelismo emocional entre la desaparición de Nicolás en el presente y la de Adriana
+en 1974: ambos eran los más jóvenes e inocentes del grupo que la entidad decidió usar
+como ancla.
+
+NOTA SOBRE LA BIBLIOTECARIA ORIGINAL — HERMINIA WATSON DUARTE (c. 1920 - fecha de
+muerte no relevante para la trama, fallecida de causas naturales años antes de 1974)
+--------------------------------------------------------------------------------------------
+Primera bibliotecaria de la Universidad, fundó en 1958 la "Colección Fundacional" —hoy
+conocida extraoficialmente como "la colección retirada"— y estableció buena parte de
+los protocolos de catalogación que Marta Solís aún utiliza. Murió antes del incidente
+de 1974 y no tiene relación directa con el Proyecto Memoria. Se incluye aquí como
+referencia de apoyo para dar contenido a la "Bibliotecaria Original" que aparece en el
+Capítulo 16 (Biblioteca Subterránea): esa aparición nocturna puede leerse como un eco
+de memoria institucional acumulada en la Biblioteca a lo largo de décadas, distinto de
+la Bibliotecaria Antigua vinculada de forma más directa a 1974. No requiere una
+resolución narrativa propia; su función es dar textura, no protagonismo.
+
+================================================================
+5. EDIFICIOS: ORÍGENES Y CAMBIOS DE NOMBRE (RESUMEN CONSOLIDADO)
+================================================================
+
+- RECTORÍA / TORRE DEL RELOJ: cimientos de la antigua torre de vigilancia de la
+  Hacienda La Concepción (c. 1875), integrados en 1954; reloj mecánico instalado en
+  1961. El núcleo bajo la Torre, escenario del Capítulo 17, ocupa aproximadamente el
+  mismo punto donde se ubicó la Unidad de Persistencia en 1974.
+
+- BIBLIOTECA CENTRAL, SÓTANO 2: incorpora cimientos parciales de la antigua "Casa
+  Grande" de la hacienda, conservados durante la ampliación de 1966.
+
+- AUDITORIO CENTRAL: inaugurado en 1968 como "Auditorio Aquiles Monge"; escenario de
+  la demostración de 1974; renombrado "Auditorio Central" en 1975 para diluir su
+  asociación pública con el incidente.
+
+- ESTUDIOS GENERALES: construido en 1956 como "Pabellón Central de Humanidades";
+  renombrado en 1976 bajo el pretexto de una reforma curricular.
+
+- CENTRO CULTURAL Y MEMORIAL: construido en 1976 como "Sala de Actos Menor y Archivo
+  Cultural"; renombrado en 1979 tras una gestión informal de familiares de personas
+  desaparecidas que pidieron algún reconocimiento simbólico. Nunca se autorizó una
+  placa con nombres. Aun así, es el edificio más cercano a un memorial real que existe
+  en el campus, y eso explica narrativamente por qué la Mesa de Investigación Diurna se
+  reúne precisamente ahí: sin que los personajes lo sepan del todo, están trabajando en
+  un lugar pensado para recordar.
+
+- COLECCIÓN FUNDACIONAL DE LA BIBLIOTECA (1958): hoy "la colección retirada",
+  parcialmente removida de circulación después de 1974.
+
+================================================================
+6. CONEXIÓN CON LA ESTRUCTURA DE TRES DÍAS Y CUATRO NOCHES
+================================================================
+
+Este trasfondo se revela de forma progresiva y nunca de golpe. La regla general es que
+ningún NPC diurno adelanta información reservada a una noche o día posterior.
+
+6.1. DÍA 1 / NOCHE 1 — SE SIEMBRA, NO SE EXPLICA
+------------------------------------------------------
+Lo que el jugador percibe: el Guarda Protector aparece sin identidad ni explicación; la
+página arrancada con el símbolo del Árbol conecta de forma intuitiva con la leyenda del
+"Árbol que Cuenta" (3.1), sin que ningún personaje la mencione explícitamente todavía;
+el recibo de Nicolás fechado en 1974 aparece como un dato extraño y aislado; la
+Bibliotecaria Antigua resuena con el rumor de 3.2, que Marta Solís niega. Ningún
+nombre propio del pasado (Salas Bejarano, Barrantes, Céspedes, Miranda) debe
+mencionarse todavía.
+
+6.2. DÍA 2 / NOCHE 2 — SE EXPLICA EL FUNCIONAMIENTO
+---------------------------------------------------------
+Marta Solís y Samuel Araya introducen el año 1974 y el nombre "Proyecto Memoria" en
+términos generales, sin biografías completas. Aparece una fotografía de la Niña de la
+Tiza (sin identificarla como Adriana). El rumor del Autobús 0 (3.3) empieza a
+confirmarse a través del Capítulo 7. La grabación de Nicolás ("las voces no son
+fantasmas, son recuerdos intentando convertirse en personas") articula, en lenguaje
+sencillo, la mecánica descrita en la Sección 2.4 de este documento. En Medicina se
+revela que Nicolás es el ancla del ciclo, sin explicar todavía por qué la entidad lo
+eligió a él en particular.
+
+6.3. DÍA 3 / NOCHE 3 — SE DESTAPA EL ENCUBRIMIENTO
+----------------------------------------------------------
+El Capítulo 13 (Historia y Derecho) es el punto de revelación central de este
+documento dentro de la trama: aquí se descubren el nombre completo de Wilfredo Salas
+Bejarano, las actas alteradas, la identificación formal del Guarda Protector como
+Rogelio Céspedes Vindas, y la fecha exacta de la demostración (14 de setiembre de
+1974). Los primeros documentos de propiedad de la antigua Hacienda La Concepción y el
+apellido Miranda aparecen aquí por primera vez, sin que el jugador entienda todavía su
+importancia completa. La leyenda de la fotografía (3.4) queda parcialmente confirmada
+y desmitificada en Artes e Informática.
+
+6.4. NOCHE 4 — SE RESUELVE EL ORIGEN Y EL PROYECTO
+------------------------------------------------------------------
+(El ciclo jugable son tres días y cuatro noches: la Noche 4 no tiene jornada diurna
+propia, por lo que este bloque se revela íntegramente de noche.)
+
+La Biblioteca Subterránea revela que "la anomalía es anterior a 1974", conectando
+directamente con el incendio de 1889 (Sección 2.1) a través de documentos y objetos de
+la Colección Fundacional de Herminia Watson Duarte. La identidad de Yolanda y Adriana
+Miranda Alvarado se revela o se insinúa con fuerza, según el nivel de investigación
+opcional completado por el jugador, aunque el destino final de Yolanda nunca llega a
+resolverse (ver 4.4). El destino de Rodrigo Barrantes sí se confirma en el núcleo bajo
+la Torre. Todo el trasfondo converge en la decisión final sobre qué hacer con el
+Proyecto Memoria (liberar, contener, intercambiar).
+
+6.5. TABLA RESUMEN
+----------------------
+Noche 1: Fenómeno descubierto. Trasfondo: cero nombres propios, solo atmósfera y
+leyendas sin confirmar.
+
+Noche 2: Funcionamiento explicado. Trasfondo: año 1974 y "Proyecto Memoria" nombrados
+en general.
+
+Noche 3: Encubrimiento revelado. Trasfondo: nombres completos de Salas Bejarano y
+Céspedes Vindas; primera mención de la familia Miranda y la hacienda.
+
+Noche 4: Origen antiguo resuelto. Trasfondo: el incendio de 1889, la identidad de
+Yolanda y Adriana Miranda, y el destino de Rodrigo Barrantes.
+
+================================================================
+7. NOTAS DE CONTINUIDAD (PARA NO CONTRADECIR EL DOCUMENTO CENTRAL)
+================================================================
+
+1. La entidad sigue sin poder crear experiencias genuinamente nuevas; todo lo descrito
+   aquí son recuerdos reales que ella reorganiza, nunca invenciones propias suyas.
+2. El experimento de 1974 no creó la anomalía: la amplificó. Este documento no cambia
+   ese punto, solo explica de dónde venía la anomalía original.
+3. El Guarda Protector conserva exactamente los rasgos ya establecidos: uniforme de
+   1974, entrega linternas, aparece en fotos antiguas, intentó detener el proyecto, no
+   puede explicar todo directamente, los perros no le temen.
+4. La Niña de la Tiza conserva exactamente sus rasgos ya establecidos: voluntaria de
+   1974, dibuja advertencias, activa alarmas, señala rutas, a veces imita la voz de
+   Nicolás, borra rostros en sus dibujos, huye de entidades hostiles. Su posible
+   identidad como Adriana Miranda es una capa adicional, no un reemplazo.
+5. Ningún nombre, incidente o institución real de Costa Rica se utiliza en este
+   documento. La Universidad Estatal Iztarú, sus edificios, su historia y todas las
+   personas mencionadas son ficticias.
+6. No se introduce combate, daño gráfico ni maltrato animal en ninguna parte de este
+   trasfondo, en línea con las Reglas de Diseño 6, 12 y 13 del documento central.
+7. Las fechas y biografías aquí propuestas son flexibles y pueden ajustarse en futuras
+   iteraciones de guion, siempre que se mantenga el orden relativo de los hechos: 1889
+   (incendio) antes de 1974 (demostración), y 1974 antes del presente narrativo del
+   juego.
+
+================================================================
+8. GANCHOS NARRATIVOS OPCIONALES (NO OBLIGATORIOS PARA LA TRAMA PRINCIPAL)
+================================================================
+
+- Un descendiente lejano y aún vivo de la familia Miranda, ajeno al campus, que podría
+  dar una entrevista opcional en el Día 3 sin saber la magnitud real de lo que ocurrió
+  con sus parientes.
+- Una carta inconclusa de Wilfredo Salas Bejarano encontrada en un anticuario o en una
+  venta de garaje, como contenido coleccionable opcional.
+- Un pequeño monumento anónimo cerca de la quebrada, sin nombre ni fecha visibles, que
+  los estudiantes actuales ignoran o malinterpretan como una escultura decorativa.
+- Una entrada de diario de Herminia Watson Duarte en la colección retirada, que
+  menciona "cosas que prefiero no catalogar" sin dar más detalle.
+- Una variante de la leyenda de las Trece Campanadas contada de forma distinta por
+  cada generación de estudiantes, como curiosidad ambiental sin peso narrativo real.
+
+================================================================
+FIN DEL DOCUMENTO
+================================================================

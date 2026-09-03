@@ -48,8 +48,181 @@ Elementos cuya procedencia no se puede confirmar:
 ____________________________________________________________
 
 ================================================================================
-ÍNDICE DE ACTIVOS DOCUMENTADOS (0)
+ÍNDICE DE ACTIVOS DOCUMENTADOS (4)
 ================================================================================
-Sin entradas todavía.
+
+ENTRADA 1
+---------
+Nombre y ubicación del contenido:
+General/Narrativa_Dialogos_Personajes_IA.txt — diálogos completos de personajes
+principales y secundarios, Día 1 a Día 4 / Noche 1 a Noche 4, incluyendo los 7
+finales.
+
+Herramienta o prompt utilizado:
+Claude (modelo Fable) vía agente autónomo. Prompt: escribir el primer borrador
+completo de diálogos de Proyecto Memoria, organizado por Día/Noche/capítulo,
+en formato de guion, basado en el documento narrativo central.
+
+Fecha aproximada y commit:
+2026-09-03. Sin commit todavía (pendiente de revisión manual).
+
+Instrucciones con las que fue creado:
+Leer el documento narrativo definitivo y las recomendaciones de producción
+antes de escribir; diálogos coherentes con personajes, tono y cronología ya
+definidos; marcar ramificaciones de decisiones del jugador; formato
+NOMBRE: línea, con acotaciones; sin diálogo de combate; tono de terror
+psicológico/sobrenatural; ficcionalizar todo respecto a la UCR real.
+
+Referencias o archivos externos utilizados:
+Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt y
+Otras recomendaciones.txt (carpeta General).
+
+Cambios y correcciones solicitados:
+Segunda pasada (2026-09-03): reescritura completa de calidad editorial vía
+Claude (modelo Opus) a pedido del dueño del proyecto, que encontró la
+primera versión "primitiva". Se corrigieron 4 artefactos de idioma
+mezclado (incluyendo "Nunca until encontré", un error de generación en
+inglés colado en español), se profundizó la voz y el subtexto de cada
+personaje, y se detectó y corrigió un agujero de continuidad real: Sharon
+respondía la pregunta de verificación de identidad pese a no haber estado
+presente esa noche según la trama original; se resolvió sin alterar la
+historia (Sharon seguía al grupo por los ductos de ventilación y escuchó
+la pregunta). El archivo pasó de 3275 a 8522 líneas. Las 5 restricciones
+de continuidad del propio documento se reverificaron tras la reescritura.
+
+Generado completamente por IA o modificado manualmente:
+Generado completamente por IA en dos pasadas (Fable para el primer
+borrador, Opus para la revisión de calidad), sin revisión manual humana
+todavía.
+
+Elementos cuya procedencia no se puede confirmar:
+N/A.
+
+ENTRADA 2
+---------
+Nombre y ubicación del contenido:
+General/Narrativa_Notas_Coleccionables_IA.txt — 14 documentos coleccionables
+(diarios, memos, correos, recortes) distribuidos en Día 1 a Día 3.
+
+Herramienta o prompt utilizado:
+Claude (modelo Fable) vía agente autónomo. Prompt: escribir entre 10 y 14
+documentos coleccionables narrativos, distribuidos en 3 días y en los
+edificios existentes del campus, con misterio progresivo.
+
+Fecha aproximada y commit:
+2026-09-03. Sin commit todavía (pendiente de revisión manual).
+
+Instrucciones con las que fue creado:
+Leer el documento narrativo central y el de recomendaciones de producción;
+contenido 100% de escritura; progresión Día 1 ambiguo/cotidiano a Día 3
+revelador; usar solo los edificios del campus ya existentes; registro de voz
+apropiado a cada formato; ficcionalizar toda referencia institucional/real.
+
+Referencias o archivos externos utilizados:
+Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt y
+Otras recomendaciones.txt (carpeta General).
+
+Cambios y correcciones solicitados:
+Segunda pasada (2026-09-03): control de calidad y consistencia vía Claude
+(modelo Opus). Corrigió 7 artefactos de idioma/gramática (spanglish,
+concordancia), resolvió inconsistencias con el archivo de Lore del Campus
+(nombre de la universidad, fecha de la demostración de 1974, nombre del
+Auditorio en la época, disciplinas del proyecto), eliminó muletillas
+repetidas entre documentos ("probablemente...") y subió el detalle
+sensorial de varios documentos sin alterar ninguna pista.
+
+Generado completamente por IA o modificado manualmente:
+Generado completamente por IA en dos pasadas (Fable para el primer
+borrador, Opus para la revisión de calidad), sin revisión manual humana
+todavía.
+
+Elementos cuya procedencia no se puede confirmar:
+N/A.
+
+ENTRADA 3
+---------
+Nombre y ubicación del contenido:
+General/Narrativa_Lore_Campus_IA.txt — historia fundacional ficticia del
+campus, origen del fenómeno sobrenatural, 5 leyendas estudiantiles y 4
+figuras del pasado con biografía.
+
+Herramienta o prompt utilizado:
+Claude (modelo Fable) vía agente autónomo. Prompt: escribir un documento de
+lore expandido que llene huecos del documento narrativo central sin
+contradecirlo, conectado con la estructura de 3 días/4 noches.
+
+Fecha aproximada y commit:
+2026-09-03. Sin commit todavía (pendiente de revisión manual).
+
+Instrucciones con las que fue creado:
+Leer el documento narrativo central y el de recomendaciones de producción;
+historia fundacional ficticia, origen del fenómeno, leyendas, figuras del
+pasado, y su conexión con los 3 días de estructura narrativa.
+
+Referencias o archivos externos utilizados:
+Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt y
+Otras recomendaciones.txt (carpeta General).
+
+Cambios y correcciones solicitados:
+Segunda pasada (2026-09-03): mismo control de calidad y consistencia que
+la Entrada 2, hecho en el mismo pase por Claude (modelo Opus). Se
+corrigieron artefactos de idioma y una inconsistencia interna de fecha de
+fundación de la hacienda; se estableció este documento como fuente
+canónica de nombres/fechas frente al de notas coleccionables.
+
+Generado completamente por IA o modificado manualmente:
+Generado completamente por IA en dos pasadas (Fable para el primer
+borrador, Opus para la revisión de calidad), sin revisión manual humana
+todavía.
+
+Elementos cuya procedencia no se puede confirmar:
+N/A.
+
+ENTRADA 4
+---------
+Nombre y ubicación del contenido:
+General/Narrativa_Trailer_StorePage_IA.txt — guion de tráiler (17 beats,
+~85 segundos) y copy de página de tienda estilo Steam.
+
+Herramienta o prompt utilizado:
+Claude (modelo Fable) vía agente autónomo. Prompt: redactar guion de tráiler
+de terror psicológico beat por beat y copy de página de tienda para
+Proyecto Memoria, sin spoilear el final.
+
+Fecha aproximada y commit:
+2026-09-03. Sin commit todavía (pendiente de revisión manual).
+
+Instrucciones con las que fue creado:
+Leer el documento narrativo definitivo y el de recomendaciones de producción;
+producir guion de tráiler (visual/narración/sonido por beat) y copy de
+tienda (tagline, descripciones, características, advertencias de contenido);
+no revelar el final ni la naturaleza completa de la entidad.
+
+Referencias o archivos externos utilizados:
+Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt y
+Otras recomendaciones.txt (carpeta General).
+
+Cambios y correcciones solicitados:
+Segunda pasada (2026-09-03): control de calidad y consistencia vía Claude
+(modelo Opus), cruzando el texto contra el Lore del Campus y los Diálogos
+ya revisados. Corrigió 12 defectos de redacción/gramática (redundancias,
+concordancias, choque de registro tú/impersonal) y 2 datos numéricos que
+no cuadraban con el propio contenido (duración total y longitud de la
+descripción corta). Ajustó dos líneas de personaje (Geiner y Nicolás) para
+que coincidan con su voz canónica ya establecida en los Diálogos, corrigió
+un mensaje de Nicolás que rompía la convención de voseo del proyecto, y
+reemplazó tres momentos genéricos de tráiler de terror por beats propios
+del lore del juego (la Bibliotecaria Antigua, la grabación de Nicolás, la
+leyenda de las Trece Campanadas). Agregó el nombre canónico "Universidad
+Estatal Iztarú", que faltaba en este archivo. Verificó de nuevo que no hay
+spoilers del final ni nombres reales.
+
+Generado completamente por IA o modificado manualmente:
+Generado completamente por IA en dos pasadas (Fable para el primer
+borrador, Opus para la revisión de calidad), sin revisión manual humana
+todavía.
+
+Elementos cuya procedencia no se puede confirmar:
+N/A.
 
 FIN DEL DOCUMENTO

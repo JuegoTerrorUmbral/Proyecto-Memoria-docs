@@ -1,0 +1,388 @@
+PROYECTO MEMORIA
+GUION DE TRÁILER Y COPY DE PÁGINA DE TIENDA (ESTILO STEAM)
+CONTENIDO GENERADO PARA USO DE MARKETING Y COMUNICACIÓN
+================================================================
+
+NOTA DE CONTEXTO
+----------------
+Proyecto Memoria es una obra de ficción. El campus universitario que aparece
+en el juego —el de la ficticia Universidad Estatal Iztarú— está inspirado
+visualmente en la arquitectura de un campus costarricense, pero es un lugar
+inventado, con edificios, historia interna, personajes, incidentes y una
+entidad sobrenatural creados para la narrativa. Ninguna persona, hecho o
+institución real está representada en este material.
+
+Este documento contiene dos entregables:
+
+1. Guion de tráiler (60 a 90 segundos), estructurado por beats numerados.
+2. Copy de página de tienda estilo Steam (título, descripciones,
+   características y advertencias de contenido).
+
+Ninguno de los dos textos revela el final de la historia, la identidad
+completa de la entidad, ni la resolución del Proyecto Memoria original
+de 1974. Se preserva el misterio para el jugador.
+
+================================================================
+1. GUION DE TRÁILER (60-90 SEGUNDOS)
+================================================================
+
+Estructura general: cotidiano → grieta en la realidad → clímax de horror →
+título. Duración estimada total: 80 segundos, u 85 con el beat de cierre
+opcional.
+
+BEAT 1 — (0:00-0:04)
+---------------------
+Visual:
+Atardecer cálido en la plaza central del campus. El protagonista y
+Nicolás caminan juntos entre estudiantes, luz dorada entre los árboles.
+Nicolás lleva la mochila colgando de un solo hombro y va pateando la
+misma piedrita desde la parada.
+
+Narración / texto en pantalla:
+(Sin texto. Diálogo ambiental apenas audible entre ambos, tono relajado.)
+
+Sonido / música:
+Ambiente diurno cálido: pájaros, murmullo de estudiantes, una campana
+lejana. Música suave, casi acogedora, en tono mayor.
+
+BEAT 2 — (0:04-0:08)
+---------------------
+Visual:
+Nicolás se despide en la entrada de la Biblioteca Central. Ya de
+espaldas, levanta la mano sin voltearse.
+
+Narración / texto en pantalla:
+NICOLÁS: "Voy a estar en la Biblioteca hasta que me saquen."
+
+Sonido / música:
+Puerta de vidrio, una campanilla de entrada. La música continúa cálida
+pero empieza a perder un armónico, apenas perceptible.
+
+BEAT 3 — (0:08-0:13)
+---------------------
+Visual:
+Corte a la clase nocturna en Estudios Generales. El protagonista
+apunta algo en un cuaderno. Afuera ya es de noche. Todo parece normal.
+
+Narración / texto en pantalla:
+(Murmullo de clase de fondo, sin diálogo claro.)
+
+Sonido / música:
+Tiza sobre pizarra, papeles, aire acondicionado. La música baja casi
+a silencio, dejando solo el ambiente.
+
+BEAT 4 — (0:13-0:17)
+---------------------
+Visual:
+Primer plano del teléfono del protagonista vibrando sobre el pupitre.
+Pantalla: un mensaje de Nicolás.
+
+Narración / texto en pantalla:
+EN PANTALLA (mensaje): "Estoy en la biblio"
+
+Sonido / música:
+Una única nota de tensión, grave y sostenida, comienza a crecer muy
+lentamente debajo del silencio.
+
+BEAT 5 — (0:17-0:23)
+---------------------
+Visual:
+Más mensajes llegan, uno tras otro, cada vez más rápido. La mano del
+protagonista aprieta el teléfono con más fuerza.
+
+Narración / texto en pantalla:
+EN PANTALLA (mensajes sucesivos, tal como los escribe Nicolás: sin
+puntos finales, a saltos):
+"Hay un libro acá que no está en el catálogo"
+"Alguien está moviendo los libros. No los está guardando, los está
+cambiando de lugar"
+"Vi a alguien igualito a vos"
+
+Sonido / música:
+La nota de tensión sube de volumen. Notificaciones cada vez más
+próximas entre sí, casi encimadas.
+
+BEAT 6 — (0:23-0:27)
+---------------------
+Visual:
+Llega un último mensaje, cortado a media frase. El indicador de
+"escribiendo" no vuelve a aparecer. El protagonista se pone de pie de
+golpe, con la silla todavía moviéndose detrás de él.
+
+Narración / texto en pantalla:
+EN PANTALLA (mensaje incompleto): "No confíes en..."
+
+Sonido / música:
+Silencio total y abrupto: la música y el ambiente se cortan de golpe
+durante un segundo entero.
+
+BEAT 7 — (0:27-0:32)
+---------------------
+Visual:
+El protagonista corre por pasillos y escaleras hacia la biblioteca.
+Las luces fluorescentes parpadean a su paso.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Pasos apresurados, respiración, un zumbido eléctrico intermitente.
+Percusión baja, muy contenida, empieza a marcar un pulso.
+
+BEAT 8 — (0:32-0:37)
+---------------------
+Visual:
+Geiner, Kenneth, Brianna y Sharon esperan frente a la entrada de la
+biblioteca. El protagonista llega con el teléfono todavía en la mano.
+Nadie discute: Geiner se adelanta para ir de primero y entran los
+cinco.
+(Nota de intención: es la última vez que los cinco aparecen juntos en
+un mismo plano abierto. Encuadrarlos así a propósito.)
+
+Narración / texto en pantalla:
+PROTAGONISTA: "No tienen que venir todos."
+GEINER: (adelantándose, sin voltear) "Callate."
+
+Sonido / música:
+Viento entre los árboles, hojas secas. El pulso de percusión se
+mantiene firme, todavía por debajo de las respiraciones.
+
+BEAT 9 — (0:37-0:42)
+---------------------
+Visual:
+Interior de la biblioteca, vista en primera persona. Pasillos entre
+estanterías, demasiado silenciosos para la hora. Una luz parpadea al
+fondo.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Pasos propios resonando en un piso vacío. El eco vuelve un poco más
+largo de lo que un pasillo de ese tamaño debería devolver.
+
+BEAT 10 — GRIETA EN LA REALIDAD (0:42-0:46)
+--------------------------------------------
+Visual:
+Al fondo de un pasillo de estanterías, una figura de espaldas acomoda
+libros a una hora en que la biblioteca ya debería estar cerrada. No se
+voltea. La luz parpadea. Cuando vuelve, la figura ya no está y los
+libros están en otro orden.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Un susurro por debajo del umbral, imposible de distinguir con
+claridad. La nota de tensión regresa, más grave.
+
+BEAT 11 — (0:46-0:50)
+-----------------------
+Visual:
+El protagonista pasa frente a un ventanal. Su reflejo tarda una
+fracción de segundo en aparecer y no coincide del todo con su postura.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Golpe de tensión corto (stinger). Corte de música a un silencio
+tenso.
+
+BEAT 12 — MONTAJE DE FENÓMENOS (0:50-0:58)
+--------------------------------------------
+Visual:
+Serie de cortes rápidos: una linterna que se apaga y se vuelve a
+encender sin que nadie la toque, una silla girando sola en un aula
+vacía, el mismo libro cayendo tres veces del mismo estante, un monitor
+de seguridad donde cruza alguien con ropa de hace cincuenta años.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Percusión creciente, capas de cuerdas disonantes, sonidos concretos
+superpuestos (madera, papel, metal).
+
+BEAT 13 — PERSECUCIÓN (0:58-1:05)
+------------------------------------
+Visual:
+Cambio a tercera persona. Por un pasillo estrecho entre estanterías
+avanza una figura con uniforme de guarda, sin prisa, girando la cabeza
+como si buscara con el oído y no con la vista. El protagonista
+retrocede, corre y se mete detrás de una estantería justo a tiempo. La
+figura pasa de largo a un metro de él. Y se detiene.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Sonido de llaves metálicas acercándose, respiración agitada del
+protagonista, la música alcanza su punto más alto de tensión sostenida.
+
+BEAT 14 — RÁFAGA DE IMÁGENES (1:05-1:11)
+--------------------------------------------
+Visual:
+Cortes de menos de un segundo cada uno: una pizarra en la que se
+escribe, sin mano, el nombre del protagonista, una niña dibujando con
+tiza en el suelo una figura a la que le falta la cara, dos siluetas
+caminando de espaldas por un pasillo (una de ellas viste como
+Nicolás), un espejo que devuelve el pasillo con una silueta de más.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Clímax orquestal con distorsión digital superpuesta. Todo el sonido
+se satura y luego se corta de golpe.
+
+BEAT 15 — FUNDIDO (1:11-1:15)
+--------------------------------
+Visual:
+Pantalla en negro absoluto.
+
+Narración / texto en pantalla:
+(Sin texto.)
+
+Sonido / música:
+Estática de radio. Muchas voces encimadas, ninguna del todo
+reconocible, pronuncian el nombre del protagonista. Ninguna lo
+pronuncia igual.
+
+BEAT 16 — TÍTULO (1:15-1:20)
+--------------------------------
+Visual:
+El título aparece formado por un fluido oscuro que se extiende sobre
+la pantalla negra, como tinta o interferencia líquida, hasta
+estabilizarse en tipografía sólida.
+
+Narración / texto en pantalla:
+PROYECTO MEMORIA
+(Debajo, más pequeño:) "Aquí no hay fantasmas. Hay recuerdos
+aprendiendo a ser personas."
+
+Sonido / música:
+Golpe final grave y seco. Después, silencio total.
+
+BEAT 17 — CIERRE (1:20-1:25, opcional)
+------------------------------------------
+Visual:
+Pantalla negra con logo pequeño y texto de estado del proyecto
+("Próximamente" o fecha, según corresponda en el momento del
+lanzamiento del tráiler).
+
+Narración / texto en pantalla:
+EN PANTALLA: "Próximamente."
+
+Sonido / música:
+Muy lejos, el reloj de la Torre da las doce. Cuando el logo está por
+desaparecer, suena una campanada más. Después, silencio completo.
+
+================================================================
+2. COPY DE PÁGINA DE TIENDA (ESTILO STEAM)
+================================================================
+
+2.1. TÍTULO Y TAGLINE
+----------------------
+Título:
+PROYECTO MEMORIA
+
+Tagline (una línea):
+Tu hermano desapareció en la biblioteca. El campus recuerda por qué.
+
+2.2. DESCRIPCIÓN CORTA (~150 caracteres)
+--------------------------------------------
+Terror psicológico sin combate en un campus ficticio: tres días para
+investigar, cuatro noches para sobrevivir y un hermano que no salió de
+la biblioteca.
+
+(Longitud: 154 caracteres.)
+
+2.3. DESCRIPCIÓN LARGA
+--------------------------
+Tu hermano menor, Nicolás, te espera leyendo en la biblioteca mientras
+asistes a una clase nocturna. A mitad de la sesión, sus mensajes
+empiezan a cambiar de tono: primero curiosidad, luego inquietud, al
+final miedo. El último llega a medias. Cuando terminas la clase, ya
+no hay forma de contactarlo, y la biblioteca donde lo dejaste no se
+parece del todo a la que conocías.
+
+Proyecto Memoria es un juego de terror psicológico y sobrenatural en
+primera y tercera persona, sin combate. Junto a cuatro amigos con
+personalidades y capacidades propias, deberás explorar un campus
+universitario ficticio que guarda, en sus paredes y en sus pasillos,
+algo más que historia: una presencia capaz de imitar voces, copiar
+rostros, reorganizar edificios enteros y volver a montar escenas que
+ya pasaron, mezcladas con las que apenas están empezando.
+
+La historia se despliega a lo largo de tres días completos de
+investigación diurna y cuatro noches de exploración sobrenatural. De
+día, el campus parece funcionar con normalidad: entrevistas testigos,
+comparas fotografías viejas, improvisas herramientas con lo que
+encuentras y preparas las rutas de la noche. De noche, esa misma
+normalidad se disuelve: aparecen pasillos que no deberían existir,
+personas que llevan décadas repitiendo un mismo gesto, y figuras que
+te llegan a la espalda sin que hayas oído un solo paso. No hay armas
+para enfrentarlas. Hay que entenderlas, evitarlas, engañarlas o
+contenerlas, cada una según sus propias reglas.
+
+Ningún encuentro es completamente seguro y ninguna partida se siente
+igual: un director de miedo dinámico decide qué aparece, cuándo y
+dónde, mientras la confianza entre tú y tus amigos determina quién
+sigue a tu lado cuando más lo necesitas y quién termina por
+alejarse. A medida que las noches avanzan, cuesta cada vez más
+distinguir a los amigos que te acompañan de las copias que la entidad
+ha aprendido a construir. Y no solo a ellos: también a tu propio
+reflejo.
+
+Proyecto Memoria no busca sobresaltarte una sola vez. Busca que no
+vuelvas a confiar en ningún pasillo vacío, en ningún reflejo ni en
+ninguna voz conocida, hasta el último amanecer.
+
+2.4. CARACTERÍSTICAS CLAVE
+------------------------------
+- Terror psicológico y sobrenatural sostenido, sin combate: las
+  amenazas se evitan, se comprenden o se contienen, nunca se
+  eliminan con armas.
+- Cambio entre primera y tercera persona en cualquier momento, con
+  eventos de terror que se presentan de forma distinta según la
+  perspectiva elegida: lo que en primera persona no alcanzas a ver, en
+  tercera lo ves llegar.
+- Ciclo de tres días de investigación diurna y cuatro noches de
+  exploración sobrenatural, con una amenaza que crece noche tras
+  noche.
+- Cuatro compañeros con personalidad, capacidades y debilidades
+  propias, y un sistema de confianza que recuerda cada decisión que
+  tomas respecto a ellos.
+- Un campus universitario ficticio completo —casi sesenta hectáreas y
+  dieciocho edificios principales—: biblioteca, facultades,
+  residencias, auditorio, la torre del reloj y exteriores con vida
+  propia.
+- Director de miedo dinámico: los eventos sobrenaturales varían entre
+  partidas, evitando patrones predecibles y sustos repetidos.
+- Diseño de sonido como sistema de alerta: cada entidad tiene una
+  firma sonora reconocible que aprenderás a temer antes de llegar a
+  verla.
+- Siete finales posibles, determinados por tus decisiones, la
+  evidencia que reúnas y la confianza que conserves con tu grupo al
+  llegar a la última noche.
+
+2.5. ADVERTENCIAS DE CONTENIDO SUGERIDAS
+--------------------------------------------
+- Terror psicológico intenso y sostenido a lo largo de toda la
+  experiencia.
+- Sustos, persecuciones y tensión constante; posibles efectos de luz
+  parpadeante o estroboscópica en escenas de terror.
+- Temática de desaparición de un menor de edad como eje central de la
+  trama.
+- Representación de manipulación psicológica, suplantación de
+  identidad y paranoia entre personajes cercanos.
+- Imágenes perturbadoras y ambientación inquietante; sin violencia
+  gráfica explícita ni daño representado hacia animales.
+- Temas de pérdida, duelo y desconfianza entre amigos.
+- Contenido no recomendado para jugadores sensibles al terror
+  psicológico intenso o a temáticas de desaparición de menores.
+
+================================================================
+FIN DEL DOCUMENTO
+================================================================
