@@ -606,11 +606,11 @@ ESTADO
 EVIDENCIA CONFIRMADA — 2026-07-13
 ---------------------------------
 - Rama local: feature/v0.1-player-cameras.
-- f8dfb21: APMPlayerCharacter, APMPlayerController y UPMCameraModeComponent;
+- 7675842: APMPlayerCharacter, APMPlayerController y UPMCameraModeComponent;
   movimiento y cámaras.
-- e8095b4: agachado híbrido.
-- 5eccd8e: limpieza de sprint/crouch al finalizar o perder posesión.
-- 947681f: HANDOFF_CODEX.md y EDITOR_SETUP_V0.1.md actualizados.
+- 672dd88: agachado híbrido.
+- 26a14a4: limpieza de sprint/crouch al finalizar o perder posesión.
+- f9cd72a: HANDOFF_CODEX.md y EDITOR_SETUP_V0.1.md actualizados.
 - Unreal Engine 5.8, Win64 Development Editor: UHT, compilación y enlace Succeeded.
 - CompileAllBlueprints con NullRHI/unattended: 0 errores, 0 warnings y 0 Blueprints
   sin cargar; BP_TestActor existente compila.
@@ -1815,10 +1815,10 @@ más adelante):
 
 ÚLTIMO COMMIT
 -------------
-Modelos-3D: fc5c973 (feat(FUR-GEN-001): mesa y 4 sillas de la soda).
-Proyecto-Memoria-docs antes de esta actualización: 96b4a31
+Modelos-3D: 6f13e00 (feat(FUR-GEN-001): mesa y 4 sillas de la soda).
+Proyecto-Memoria-docs antes de esta actualización: a169213
 (docs: actualizar registro de trabajo actual con el cierre de la sesión 2026-07-13).
-Proyecto-Memory antes del próximo handoff: 947681f
+Proyecto-Memory antes del próximo handoff: f9cd72a
 (docs(editor): agregar guía de integración v0.1.0).
 
 ARCHIVOS MODIFICADOS
@@ -1972,7 +1972,7 @@ Cada versión debe poder abrirse, jugarse y probarse antes de comenzar la siguie
 ==========================================================================================
 
 [X] Claude revisó y publicó la rama `main` de `Proyecto-Memoria-docs`.
-[X] `main` local y `origin/main` quedaron sincronizadas en `0702dd6`.
+[X] `main` local y `origin/main` quedaron sincronizadas en `8071d82`.
 [X] El registro maestro documenta los activos de exteriores, parqueos, soda,
     residencias y edificios registrados durante esta sesión.
 [X] Los cambios se limitaron al repositorio de documentación y a `Modelos3D`.

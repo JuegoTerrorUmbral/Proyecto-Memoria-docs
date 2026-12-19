@@ -438,8 +438,8 @@ main (en los tres repositorios).
 
 ÚLTIMO COMMIT
 -------------
-Proyecto-Memory: 76b89bf (docs: eliminar copia local de Docs/).
-Proyecto-Memoria-docs: 622526b (Docs).
+Proyecto-Memory: fae1615 (docs: eliminar copia local de Docs/).
+Proyecto-Memoria-docs: ce188aa (Docs).
 Modelos-3D: sin commits todavía.
 
 AGENTE ACTUAL
