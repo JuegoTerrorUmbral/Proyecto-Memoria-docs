@@ -630,6 +630,21 @@ PENDIENTE PARA [X]
 - No hay push, merge ni tag de v0.1.0; la rama permanece local y la versión oficial
   anterior no está formalmente cerrada.
 
+ACTUALIZACIÓN — 2026-12-18 (prevalece sobre la evidencia del 2026-07-13)
+------------------------------------------------------------------------
+- Existen y cargan con su clase C++ correcta BP_PlayerCharacter y
+  BP_PlayerController. También existen BP_GameMode_DeveloperTesting, seis Input
+  Actions e IMC_Player.
+- La rama feature/v0.1-player-cameras está publicada en origin. Sigue sin merge a
+  main y sin tag v0.1.0_player.
+- El mapa de inicio es L_Campus_Natural. Player Start, puerta y fragmentos de
+  prueba quedan sobre el suelo; límite de muerte por caída en Z=-2000 (a27e853).
+- El propietario probó el campus en el Editor e informó que todo funciona, salvo
+  que el personaje flotaba. Corregido en 8203e2a; falta confirmarlo a la vista.
+- Pruebas automáticas correctas: puerta, fragmentos 2/2, muerte y reaparición.
+- Detalle: Proyecto-Memory/QA_PLAYER_V0.1.md. Las casillas de arriba no se han
+  revisado una por una contra esa matriz; hacerlo antes de cerrar la versión.
+
 ------------------------------------------------------------------------------------------
 VERSIÓN 0.2.0 — SISTEMA DE INTERACCIÓN Y OBJETOS
 ------------------------------------------------------------------------------------------
